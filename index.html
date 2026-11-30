@@ -3286,6 +3286,11 @@
         "\uD83D\uDD12 " + up.n + "일차<small>" + esc(up.t) + "</small></button>";
     }
     el.innerHTML = h;
+    var on = el.querySelector(".daychip.on");
+    if (on) {
+      var o = on.getBoundingClientRect(), e = el.getBoundingClientRect();
+      if (o.left < e.left || o.right > e.right) el.scrollLeft += (o.left - e.left) - 12;
+    }
   }
 
   function renderModeTabs() {
