@@ -100,6 +100,9 @@
   table.conj.flat thead th:first-child{width:auto;background:var(--soft)}
   table.conj.flat td{font-size:13.5px;padding:7px 5px}
   table.conj.flat td:nth-child(2){color:var(--accent2);font-weight:800}
+  table.conj.six{font-size:12.5px}
+  table.conj.six th,table.conj.six td{padding:7px 2px}
+  table.conj.six td:first-child{white-space:nowrap;font-size:12px;letter-spacing:-.02em}
   table.conj tr.outside th,table.conj tr.outside td{background:#F7F3EC}
   table.conj tr.outside td{color:#7E7166}
   .e{color:var(--accent);font-weight:800}
@@ -1471,12 +1474,116 @@
             expl: "si + 현재 tengo → 주절 미래 haré · «si tuviera tiempo, haría»는 접속법 과거 가정문(다음 새 진도)"
           }
         ]
+      },
+      d14: {
+        label: "14일차",
+        date: "2026-11-30",
+        title: "시제 총정리 & 헷갈리는 동사 쌍",
+        summary: "화요일 새 진도 전 마지막 총정리예요. 헷갈리는 동사 쌍 4종과 한 동사로 6시제 잇기를 표로 보고, 카드 24장과 혼합 퀴즈 10문제로 1~13일차를 마무리해요.",
+        cards: [
+          { v: "ser", m: "그는 아주 친절한 사람이에요", s: "성격 → ser", a: "es", ex: "Mi vecino es muy amable con todos.", ko: "우리 이웃은 모두에게 아주 친절해요.", n: "성격·본질은 ser · 그날의 기분이면 «está amable»" },
+          { v: "estar", m: "수프가 맛있어요", s: "음식 상태 → estar", a: "está", ex: "La sopa está rica.", ko: "수프가 맛있어요.", n: "맛은 그때의 상태 → estar · «es rica»면 '부자다'가 돼요" },
+          { v: "estar", m: "그는 이제 준비됐어요", s: "listo 뜻 변화", a: "está listo", ex: "Ya está listo para salir.", ko: "이제 나갈 준비가 됐어요.", n: "«es listo»는 '영리하다', «está listo»는 '준비됐다'" },
+          { v: "ir", m: "내일 너희 집에 갈게", s: "ir a + 장소", a: "voy a ir", ex: "Mañana voy a ir a tu casa.", ko: "내일 너희 집에 갈게.", n: "ir는 상대 쪽으로 움직여요 · 반대 방향은 venir" },
+          { v: "venir", m: "우리 집에 올래?", s: "상대가 나에게 오는", a: "vienes", ex: "¿Vienes a mi casa esta noche?", ko: "오늘 밤 우리 집에 올래?", n: "듣는 사람이 말하는 사람 쪽으로 오면 venir · e→ie" },
+          { v: "venir de", m: "방금 헬스장에서 왔어요", s: "venir de + 장소", a: "vengo del gimnasio", ex: "Vengo del gimnasio, por eso estoy sudado.", ko: "방금 헬스장에서 왔어요, 그래서 땀범벅이에요.", n: "«venir de» = ~에서 오다 · «ir a» = ~에 가다" },
+          { v: "saber", m: "수영할 줄 알아요", s: "기술 + 원형", a: "sé nadar", ex: "Sé nadar desde niño.", ko: "어릴 때부터 수영할 줄 알아요.", n: "saber + 동사원형 = ~할 줄 안다 · yo는 강세 있는 sé" },
+          { v: "conocer", m: "마드리드를 잘 알아요", s: "장소를 알다", a: "conozco", ex: "Conozco Madrid bastante bien.", ko: "마드리드를 꽤 잘 알아요.", n: "conocer의 yo는 zco · 도시·사람·작품에 써요" },
+          { v: "conocer", m: "작년에 그 가수를 처음 만났어요", s: "점과거 → 뜻 변화", a: "conocí", ex: "Conocí a ese cantante en un concierto el año pasado.", ko: "작년 콘서트에서 그 가수를 처음 만났어요.", n: "점과거 «conocí»는 '처음 만났다' · «conocía»는 '알고 지냈다'" },
+          { v: "saber", m: "어제 그 소식을 알게 됐어요", s: "점과거 → 뜻 변화", a: "supe", ex: "Supe la noticia ayer por la mañana.", ko: "어제 아침에 그 소식을 알게 됐어요.", n: "점과거 «supe»는 '알게 됐다' · «sabía»는 '알고 있었다'" },
+          { v: "pedir", m: "물 한 잔 달라고 했어요", s: "물건·도움 요청", a: "pedí", ex: "Le pedí un vaso de agua al camarero.", ko: "종업원에게 물 한 잔을 달라고 했어요.", n: "pedir는 '달라고 하다·주문하다' · e→i (pido · pedí)" },
+          { v: "preguntar", m: "역이 어디인지 물어봤어요", s: "질문하다", a: "pregunté", ex: "Le pregunté dónde estaba la estación.", ko: "역이 어디인지 물어봤어요.", n: "preguntar는 '묻다' · «preguntar por»는 '…에 대해 묻다'" },
+          { v: "pedir", m: "조용히 해 달라고 부탁해요", s: "pedir que + 접속법", a: "le pido que haga", ex: "Le pido que haga silencio, por favor.", ko: "조용히 해 달라고 부탁드려요.", n: "pedir que + 접속법 · 부탁하는 상대가 다르면 «que»가 필요해요" },
+          { v: "salir", m: "보통 7시에 집을 나서요", s: "yo · 현재", a: "salgo", ex: "Normalmente salgo de casa a las siete.", ko: "보통 7시에 집을 나서요.", n: "salir의 yo는 salgo(-go형) · 6시제 표의 출발점" },
+          { v: "salir", m: "어제 6시에 나갔어요", s: "yo · 점과거", a: "salí", ex: "Ayer salí a las seis para el aeropuerto.", ko: "어제 6시에 공항으로 나갔어요.", n: "salir 점과거는 규칙(-í) · 미래는 saldré" },
+          { v: "volver", m: "내일 일찍 돌아올 거예요", s: "yo · 단순미래", a: "volveré", ex: "Volveré mañana temprano.", ko: "내일 일찍 돌아올 거예요.", n: "volver 미래는 규칙(volveré) · 현재는 e→ue «vuelvo»" },
+          { v: "volver", m: "일찍 돌아오길 바라요", s: "yo · 접속법", a: "vuelva", ex: "Ojalá vuelva pronto del viaje.", ko: "여행에서 일찍 돌아오길 바라요.", n: "volver 접속법도 부츠(o→ue) — vuelva · nosotros volvamos" },
+          { v: "escribir", m: "어릴 때 일기를 썼어요", s: "yo · 선과거", a: "escribía", ex: "De niño escribía un diario cada noche.", ko: "어릴 때 매일 밤 일기를 썼어요.", n: "선과거는 습관 — escribía · «anoche escribí»는 한 번 쓴 사건" },
+          { v: "escribir", m: "편지 한 통 써 주길 바라요", s: "접속법", a: "escribas", ex: "Quiero que me escribas una carta.", ko: "내게 편지 한 통 써 주길 바라요.", n: "quiero que + 접속법 2인칭 escribas · 과거분사는 escrito" },
+          { v: "ver", m: "오늘 아침 뉴스에서 봤어요", s: "yo · 현재완료", a: "he visto", ex: "Esta mañana lo he visto en las noticias.", ko: "오늘 아침 뉴스에서 그걸 봤어요.", n: "«esta mañana»는 아직 끝나지 않은 오늘 · 분사는 visto" },
+          { v: "ver", m: "주말에 너를 볼 거야", s: "yo · 단순미래", a: "veré", ex: "Te veré el fin de semana.", ko: "주말에 너를 볼 거야.", n: "ver 미래는 규칙 veré · 접속법은 vea" },
+          { v: "usted 명령", m: "여기 앉으세요", s: "정중 명령 + 대명사", a: "siéntese", ex: "Siéntese aquí, por favor.", ko: "여기 앉으세요.", n: "usted 명령 = 접속법 3인칭 + 대명사는 뒤에 · 강세 siéntese" },
+          { v: "usted 부정", m: "걱정하지 마세요", s: "정중 부정 명령", a: "no se preocupe", ex: "No se preocupe, todo va bien.", ko: "걱정하지 마세요, 다 잘되고 있어요.", n: "부정은 «no»와 동사 사이에 대명사 — no se preocupe" },
+          { v: "관계절", m: "일본어 할 줄 아는 동료를 찾고 있어요", s: "아직 못 만난 사람 → 접속법", a: "que sepa", ex: "Busco un compañero que sepa japonés.", ko: "일본어 할 줄 아는 동료를 찾고 있어요.", n: "아직 만나지 못한 조건의 사람 → 접속법 sepa · 정해진 사람이면 «que sabe»" }
+        ],
+        quiz: [
+          {
+            text: "Mi profesor (ser) {} muy divertido, pero hoy (estar) {} un poco serio.",
+            answers: [["es"], ["está"]],
+            options: [["es", "está", "sea", "era"], ["está", "es", "esté", "estaba"]],
+            hint: "성격은 ser, 오늘 그날의 상태는 estar예요.",
+            expl: "성격·본질 → es · «hoy»가 붙은 일시적 상태 → está"
+          },
+          {
+            text: "Ana (ser) {} muy lista, pero hoy todavía no (estar) {} lista para salir.",
+            answers: [["es"], ["está"]],
+            options: [["es", "está", "sea", "fue"], ["está", "es", "esté", "era"]],
+            hint: "«lista»가 '영리한'인지 '준비된'인지에 따라 동사가 달라져요.",
+            expl: "«es lista» = 영리하다 · «está lista» = 준비됐다 · 형용사 하나로 뜻이 갈려요"
+          },
+          {
+            text: "Esta noche (venir, tú) {} a mi casa, ¿no? Yo mañana (ir, yo) {} a la tuya.",
+            answers: [["vienes"], ["voy"]],
+            options: [["vienes", "vas", "vendrás", "viniste"], ["voy", "vengo", "iré", "fui"]],
+            hint: "듣는 사람이 나 쪽으로 오면 venir, 내가 상대 쪽으로 가면 ir예요.",
+            expl: "venir는 말하는 사람 쪽으로 → vienes · ir는 상대 쪽으로 → voy · 두 동사는 방향이 반대예요"
+          },
+          {
+            text: "(saber, yo) {} nadar, pero no (conocer, yo) {} ninguna piscina cerca de aquí.",
+            answers: [["sé"], ["conozco"]],
+            options: [["sé", "conozco", "sabes", "supe"], ["conozco", "sé", "conozca", "conocí"]],
+            hint: "~할 줄 안다는 saber + 원형, 장소를 안다는 conocer예요.",
+            expl: "saber의 yo는 sé · conocer의 yo는 conozco(zco) · «sé nadar»는 기술, «conozco Madrid»는 경험"
+          },
+          {
+            text: "A Marta la (conocer, yo) {} en un viaje en 2019, y su número lo (saber, yo) {} mucho después.",
+            answers: [["conocí"], ["supe"]],
+            options: [["conocí", "conocía", "conozco", "conoceré"], ["supe", "sabía", "sé", "sabré"]],
+            hint: "«처음 만났다»는 conocer의 점과거, «알게 됐다»는 saber의 점과거예요.",
+            expl: "conocí = 처음 만났다 · supe = 알게 됐다 · 선과거 «conocía · sabía»는 알고 지내던 상태"
+          },
+          {
+            text: "Le (pedir, yo) {} un favor a mi jefe y le (preguntar, yo) {} si podía salir antes.",
+            answers: [["pedí"], ["pregunté"]],
+            options: [["pedí", "pregunté", "pedía", "pido"], ["pregunté", "pedí", "preguntaba", "pregunto"]],
+            hint: "부탁은 pedir, 질문은 preguntar예요. 둘 다 yo 점과거 규칙형이에요.",
+            expl: "pedir → pedí(부탁했다) · preguntar → pregunté(물었다) · pedir는 e→i라 «pido · pidió»도 함께 외워요"
+          },
+          {
+            text: "Esta semana (ver, yo) {} tres películas, la semana pasada (ver, yo) {} dos, y de niño (ver, yo) {} dibujos todos los días.",
+            answers: [["he visto"], ["vi"], ["veía"]],
+            options: [["he visto", "vi", "veía", "veré"], ["vi", "he visto", "veía", "veré"], ["veía", "vi", "he visto", "veré"]],
+            hint: "«esta semana»는 아직 안 끝난 기간, «la semana pasada»는 끝난 시점, «de niño»는 습관이에요.",
+            expl: "아직 안 끝난 기간 → 현재완료 he visto · 끝난 시점 → 점과거 vi · 반복된 습관 → 선과거 veía"
+          },
+          {
+            text: "Mañana (salir, yo) {} temprano, y si (volver, yo) {} antes de las seis, (ver, yo) {} la película contigo.",
+            answers: [["saldré"], ["vuelvo"], ["veré"]],
+            options: [["saldré", "salgo", "saldría", "salí"], ["vuelvo", "vuelva", "volveré", "volvía"], ["veré", "vería", "veo", "vi"]],
+            hint: "«si» 뒤는 현재, 주절은 미래예요. salir의 미래 어간은 saldr-!",
+            expl: "미래 계획 → saldré · si + 현재 → vuelvo · 주절 미래 → veré"
+          },
+          {
+            text: "Busco un compañero que (saber) {} japonés, pero el compañero que (saber) {} inglés ya está en mi equipo.",
+            answers: [["sepa"], ["sabe"]],
+            options: [["sepa", "sabe", "sabrá", "supo"], ["sabe", "sepa", "supo", "sabrá"]],
+            hint: "아직 못 만난 사람은 접속법, 이미 정해진 특정 사람은 직설법이에요.",
+            expl: "찾는 조건의 사람 → 접속법 sepa · 이미 알고 있는 사람 → 직설법 sabe"
+          },
+          {
+            text: "Señor, (decir, usted) {} su nombre, por favor. Y no (decir, usted) {} que no lo sabe.",
+            answers: [["dígame"], ["me diga"]],
+            options: [["dígame", "dime", "me diga", "diga me"], ["me diga", "diga me", "me dice", "me dirá"]],
+            hint: "usted 명령은 접속법 3인칭이에요. 긍정은 대명사를 뒤에 붙이고, 부정은 «no»와 동사 사이에 넣어요.",
+            expl: "usted 명령 diga + me = dígame(강세) · 부정은 no + me + diga = no me diga"
+          }
+        ]
       }
     },
     upcoming: [
-      { n: 14, t: "1~13일차 누적 복습", ex: "월요일은 복습 · 새 진도는 화요일" },
-      { n: 15, t: "새 진도 — 접속법 과거", ex: "화요일 12월 1일 · si 조건문과 함께" },
-      { n: 16, t: "1~15일차 누적 복습", ex: "수요일은 복습 · 새 진도는 금요일" }
+      { n: 15, t: "새 진도 — 접속법 과거·si 조건문", ex: "화요일 12월 1일" },
+      { n: 16, t: "1~15일차 누적 복습", ex: "수요일 12월 2일 · 복습" },
+      { n: 17, t: "1~16일차 누적 복습", ex: "목요일 복습 · 새 진도는 금요일" }
     ]
   };
 
@@ -2848,6 +2955,147 @@
     ["el móvil", "휴대폰"]
   ];
 
+  /* 14일차 시제 총정리 표 */
+  var T14_SER = {
+    cols: [
+      { h: "구분", s: "" },
+      { h: "ser", s: "본질" },
+      { h: "estar", s: "상태" }
+    ],
+    rows: [
+      ["쓰임", "성격·정체·직업", "상태·위치·진행"],
+      ["예문", "Es profesor.", "Está cansado."],
+      ["listo", "영리하다", "준비됐다"],
+      ["aburrido", "지루한 사람", "지루해하는"],
+      ["rico", "부자다", "맛있다"]
+    ]
+  };
+
+  var T14_IR = {
+    cols: [
+      { h: "구분", s: "" },
+      { h: "ir", s: "→ 다른 곳" },
+      { h: "venir", s: "→ 나에게" }
+    ],
+    rows: [
+      ["방향", "나 → 다른 곳", "다른 곳 → 나"],
+      ["현재 yo", "voy", "vengo"],
+      ["예문", "Voy a tu casa.", "¿Vienes a mi casa?"],
+      ["전치사", "ir a : ~에 가다", "venir de : ~에서 오다"],
+      ["질문", "¿Vas a la fiesta?", "¿Vienes a mi fiesta?"]
+    ]
+  };
+
+  var T14_SABER = {
+    cols: [
+      { h: "구분", s: "" },
+      { h: "saber", s: "머리로 아는 것" },
+      { h: "conocer", s: "만나 본 것" }
+    ],
+    rows: [
+      ["대상", "사실·정보·방법", "사람·장소·작품"],
+      ["현재 yo", "sé", "conozco"],
+      ["원형과 함께", "~할 줄 안다", "—"],
+      ["점과거 yo", "알게 됐다", "처음 만났다"],
+      ["선과거 yo", "알고 있었다", "알고 지냈다"],
+      ["예문", "Sé la respuesta.", "Conozco a Marta."]
+    ]
+  };
+
+  var T14_PEDIR = {
+    cols: [
+      { h: "구분", s: "" },
+      { h: "pedir", s: "달라고 하기" },
+      { h: "preguntar", s: "물어보기" }
+    ],
+    rows: [
+      ["뜻", "달라고 하기·주문", "묻다·질문하기"],
+      ["현재 yo", "pido", "pregunto"],
+      ["점과거 yo", "pedí", "pregunté"],
+      ["목적어", "la cuenta · un favor", "la hora · el precio"],
+      ["연결", "pedir que + 접속법", "preguntar si + 직설법"]
+    ]
+  };
+
+  var T14_SIX = {
+    cols: [
+      { h: "시제", s: "yo" },
+      { h: "salir", s: "나서다" },
+      { h: "volver", s: "돌아오다" },
+      { h: "escribir", s: "쓰다" },
+      { h: "ver", s: "보다" }
+    ],
+    rows: [
+      ["① 현재", "salgo", "v~ue~lvo", "escribo", "veo"],
+      ["② 현재완료", "he salido", "he v~ue~lto", "he escrito", "he visto"],
+      ["③ 점과거", "salí", "volví", "escribí", "vi"],
+      ["④ 선과거", "salía", "volvía", "escribía", "veía"],
+      ["⑤ 미래", "saldré", "volveré", "escribiré", "veré"],
+      ["⑥ 접속법", "salga", "v~ue~lva", "escriba", "vea"]
+    ]
+  };
+
+  var T14_USTED = {
+    cols: [
+      { h: "정중한 명령", s: "" },
+      { h: "usted", s: "한 분" },
+      { h: "ustedes", s: "여러 분" }
+    ],
+    rows: [
+      ["말해 주세요", "^dígame^", "^díganme^"],
+      ["앉으세요", "^siéntese^ aquí", "^siéntense^ aquí"],
+      ["그것을 주세요", "^démelo^", "^dénmelo^"],
+      ["기다리세요", "^espéreme^", "^espérenme^"],
+      ["말하지 마세요", "no me ^diga^", "no me ^digan^"],
+      ["걱정 마세요", "no se ^preocupe^", "no se ^preocupen^"]
+    ]
+  };
+
+  var T14_REL = {
+    cols: [
+      { h: "상황", s: "" },
+      { h: "예문", s: "" }
+    ],
+    rows: [
+      ["아직 못 만난 사람 (접속법)", "Busco un compañero que ^sepa^ japonés."],
+      ["이미 정해진 사람 (직설법)", "El compañero que ^sabe^ japonés está de vacaciones."],
+      ["아직 없는 물건 (접속법)", "Quiero un piso que ^tenga^ terraza."],
+      ["실제로 있는 물건 (직설법)", "Vivo en un piso que ^tiene^ terraza."],
+      ["있는지 모르는 사람 (접속법)", "¿Hay alguien que ^hable^ coreano?"],
+      ["있다고 확신하는 사람 (직설법)", "Sé que hay alguien que ^habla^ coreano."]
+    ]
+  };
+
+  var VOCAB14 = [
+    ["ser listo", "영리하다"],
+    ["estar listo", "준비됐다"],
+    ["está rico", "맛있다"],
+    ["ir a + 장소", "~에 가다"],
+    ["venir de", "~에서 오다"],
+    ["saber + 원형", "~할 줄 안다"],
+    ["conocer a", "~를 알다"],
+    ["pedir", "달라고 하기"],
+    ["preguntar", "물어보기"],
+    ["la cuenta", "계산서"],
+    ["supe", "알게 됐다"],
+    ["conocí", "처음 만났다"],
+    ["desde ahora", "이제부터"],
+    ["aquella época", "그 시절"],
+    ["mientras tanto", "그동안에"],
+    ["al principio", "처음에는"],
+    ["al final", "마지막에"],
+    ["por eso", "그래서"],
+    ["sin embargo", "그러나"],
+    ["dígame", "말씀하세요"]
+  ];
+
+  function sixTableHTML(cols, rows) {
+    return flatTableHTML(cols, rows).replace(
+      'class="conj tight flat"',
+      'class="conj tight flat six"'
+    );
+  }
+
   var IRREG = [
     {
       verb: "ser", meaning: "~이다 (성질·정체·직업)", badge: "완전 불규칙",
@@ -3557,6 +3805,34 @@
       h += aheadHTML("5", "실전 어휘 — 시간 단서와 문장 도구",
         "문장 앞에 오는 시간 표현과 접속 표현을 소리 내어 익혀 두면, 읽다가 시제와 법이 먼저 보여요.",
         vocabHTML(VOCAB13));
+    } else if (state.day === "d14") {
+      h += aheadHTML("1", "헷갈리는 필수 동사 쌍 4종",
+        "뜻이 비슷해 보여도 쓰는 자리가 다른 네 쌍이에요. 표의 '쓰임' 줄만 기억해도 절반은 맞혀요.",
+        flatTableHTML(T14_SER.cols, T14_SER.rows) +
+        '<div class="axis"><span><i class="e-c"></i>본질 · 정체는 ser</span><span><i style="background:#DCD0C2"></i>지금 상태는 estar</span></div>' +
+        flatTableHTML(T14_IR.cols, T14_IR.rows) +
+        flatTableHTML(T14_SABER.cols, T14_SABER.rows) +
+        flatTableHTML(T14_PEDIR.cols, T14_PEDIR.rows) +
+        '<div class="tip"><b>한 줄 구분</b> · ser=본질·정체, estar=지금의 상태 · ir=나→저기, venir=저기→나 · saber=머리로 아는 것, conocer=만나 본 것 · pedir=달라고 하기, preguntar=물어보기.<br><b>시험 단골</b> · «es listo»(영리하다) ↔ «está listo»(준비됐다), «supe»(알게 됐다) ↔ «conocí»(처음 만났다).<br><b>같이 쓰기</b> · «Es muy amable, pero hoy está cansado»처럼 한 문장 안에서 둘 다 나와요.</div>');
+
+      h += aheadHTML("2", "한 동사로 6시제 잇기 — salir · volver · escribir · ver",
+        "같은 동사를 여섯 시제의 «yo»로 나란히 놓았어요. ①에서 ⑥으로 소리 내어 읽으면 시제 감각이 한 번에 정리돼요.",
+        sixTableHTML(T14_SIX.cols, T14_SIX.rows) +
+        '<div class="tip"><b>규칙이 보이는 지점</b> · ② 현재완료는 모두 «haber + 과거분사»(he salido · he vuelto · he escrito · he visto)라 분사만 외우면 돼요.<br><b>불규칙만</b> · salir 미래는 saldr- · volver는 현재·접속법에서 o→ue(vuelvo · vuelva) · escribir 분사는 escrito · ver는 점과거 vi, 분사 visto.<br><b>선과거는 전부 규칙</b> · salía · volvía · escribía · veía — 여섯 형태 모두 í에 강세예요.<br><b>시제 고르기</b> · 아직 안 끝난 기간이면 ②, 끝난 사건이면 ③, 습관·배경이면 ④, 아직 안 온 일이면 ⑤나 ⑥!</div>');
+
+      h += aheadHTML("3", "화요일 진도 전 체크 ① — usted · ustedes 정중 명령",
+        "윗사람·낯선 사람에게는 usted, 여러 사람에게 정중하게는 ustedes를 써요. 명령형 모양은 8일차 접속법 3인칭과 똑같아요.",
+        flatTableHTML(T14_USTED.cols, T14_USTED.rows) +
+        '<div class="tip"><b>정중 명령 = 접속법 3인칭</b> · usted는 «hable · diga · pase»(3인칭 단수), ustedes는 «hablen · digan · pasen»(3인칭 복수)과 모양이 같아요.<br><b>대명사 어순</b> · 긍정은 동사 뒤에 붙여 «dígame · dígamelo · siéntese»(길어지면 강세 부호), 부정은 «no»와 동사 사이에 떼어 «no me diga · no se preocupe».<br><b>더 부드럽게</b> · «¿Podría + 원형?»(7일차 조건형)을 쓰면 한층 공손해요 — «¿Podría repetirlo?»<br><b>ustedes</b> · 스페인에서는 여러 사람에게 vosotros를 쓰지만, 라틴아메리카에서는 ustedes 하나로 통일돼요.</div>');
+
+      h += aheadHTML("4", "화요일 진도 전 체크 ② — 관계절: 아는 대상 vs 찾는 대상",
+        "«que» 뒤에서 명사를 설명할 때도 법이 갈려요. 그 사람·물건이 이미 있는지, 아직 없거나 있을지 모르는지가 기준이에요.",
+        flatTableHTML(T14_REL.cols, T14_REL.rows) +
+        '<div class="tip"><b>한 줄 감각</b> · 이미 존재하면 직설법, 아직 없거나 있을지 모르면 접속법이에요. «una secretaria que hable inglés»는 아직 못 만난 조건, «la secretaria que habla inglés»는 이미 아는 사람.<br><b>사람 앞의 «a»</b> · 특정 인물이면 «busco <b>a</b> la secretaria», 불특정이면 «busco <b>una</b> secretaria».<br><b>질문</b> · «¿Hay alguien que sepa…?»는 있는지 모르니 접속법, «Sé que hay alguien que sabe…»는 확신하니 직설법.<br><b>희망</b> · «Quiero un piso que tenga terraza»처럼 아직 정하지 못한 조건도 접속법이에요.</div>');
+
+      h += aheadHTML("5", "실전 어휘 — 동사 쌍 · 시간 · 연결 표현",
+        "동사 쌍의 구분과 글을 잇는 표현을 함께 익혀 두면, 다음 새 진도(접속법 과거·si 조건문)에서 문장이 훨씬 길어져도 버틸 수 있어요.",
+        vocabHTML(VOCAB14));
     }
     return h;
   }
