@@ -3043,12 +3043,117 @@
           }
         ]
       }
+,
+      d29: {
+        label: "29일차",
+        date: "2026-12-15",
+        title: "간접화법 — 남의 말·질문·부탁 전하기",
+        summary: "화요일 새 진도예요. 오늘은 남이 한 말을 내 말로 다시 옮기는 간접화법(estilo indirecto)을 배워요. 전달 동사가 «dice que»처럼 현재면 들은 시제를 그대로 두고, «dijo que»처럼 과거면 시제를 한 칸 뒤로 물려요(현재 → 선과거, 현재완료·점과거 → 과거완료, 미래 → 조건형, 명령 → 접속법 과거). 질문은 «si»와 의문사로, 부탁·명령은 «que + 접속법 과거»로 옮기고, «hoy · ayer · mañana · aquí» 같은 시간·장소 표현도 함께 바꿔요. 카드 24장과 퀴즈 10문제(20빈칸)로 익혀요.",
+        cards: [
+          { v: "«Vengo ahora»", m: "지금 온다고 했어요", s: "현재 → 선과거", a: "Dijo que ^venía^ en ese momento.", ex: "«Vengo ahora», dijo. → Dijo que venía en ese momento.", ko: "«지금 간다»고 했어요 → 그때 온다고 했어요.", n: "현재 «vengo»는 과거 전달에서 선과거 «venía» · «ahora»도 «en ese momento»로" },
+          { v: "«He terminado»", m: "끝냈다고 했어요", s: "현재완료 → 과거완료", a: "Dijo que ^había terminado^.", ex: "«He terminado el informe», dijo. → Dijo que había terminado el informe.", ko: "보고서 끝냈다고 했어요.", n: "현재완료 «he terminado»는 과거완료 «había terminado»로 한 칸" },
+          { v: "«Lo hice ayer»", m: "어제 했다고 했어요", s: "점과거 → 과거완료", a: "Dijo que lo ^había hecho^ el día anterior.", ex: "«Lo hice ayer», dijo. → Dijo que lo había hecho el día anterior.", ko: "어제 했다고 했어요.", n: "점과거 «hice»는 과거완료 «había hecho» · «ayer» → «el día anterior»" },
+          { v: "«Te llamaré»", m: "전화하겠다고 했어요", s: "미래 → 조건형", a: "Dijo que me ^llamaría^.", ex: "«Te llamaré luego», dijo. → Dijo que me llamaría luego.", ko: "이따 전화하겠다고 했어요.", n: "단순미래 «llamaré»는 조건형 «llamaría»로 · «-ría»가 과거에서 본 미래" },
+          { v: "«Voy a salir»", m: "나간다고 했어요", s: "ir a → iba a", a: "Dijo que ^iba a^ salir.", ex: "«Voy a salir un rato», dijo. → Dijo que iba a salir un rato.", ko: "잠깐 나간다고 했어요.", n: "«ir a + 원형»은 «iba a + 원형» · 미래를 말로 옮기면 «iría a salir»보다 «iba a salir»가 자연스러워요" },
+          { v: "«¡Ven!»", m: "오라고 했어요", s: "명령 → 접속법 과거", a: "Me dijo que ^viniera^.", ex: "«¡Ven!», dijo. → Me dijo que viniera.", ko: "«와!»라고 해서 오라고 했어요.", n: "긍정 명령 «ven»은 접속법 과거 «viniera»로 · «que viene»·«que venga» ✗" },
+          { v: "«Termínalo hoy»", m: "오늘 끝내 달라고 했어요", s: "부탁 → 접속법 과거", a: "Me pidió que lo ^terminara^ ese día.", ex: "«Termínalo hoy», dijo. → Me pidió que lo terminara ese día.", ko: "오늘 끝내 달라고 했어요.", n: "pedir que + 접속법 과거 · «hoy» → «ese día»" },
+          { v: "«Quiero que vengas»", m: "오길 바란다고 했어요", s: "접속법 현재 → 과거", a: "Dijo que quería que ^viniera^.", ex: "«Quiero que vengas», dijo. → Dijo que quería que viniera.", ko: "오길 바란다고 했어요.", n: "«quiero»는 «quería», «vengas»는 «viniera» — 두 동사가 같이 내려가요" },
+          { v: "«¿Vienes?»", m: "오냐고 물었어요", s: "Yes/No → si", a: "Me preguntó ^si venía^.", ex: "«¿Vienes a la cena?», preguntó. → Me preguntó si venía a la cena.", ko: "저녁에 오냐고 물었어요.", n: "예/아니오 질문은 «si» · 물음표 없이 평서문으로" },
+          { v: "«¿Dónde vives?»", m: "어디 사는지 물었어요", s: "의문사 질문", a: "Me preguntó ^dónde vivía^.", ex: "«¿Dónde vives?», preguntó. → Me preguntó dónde vivía.", ko: "어디 사는지 물었어요.", n: "의문사 + 평서문 어순 · «vivía dónde» ✗ · 물음표 없음" },
+          { v: "«¿Qué quieres?»", m: "뭘 원하는지 물었어요", s: "의문사 질문", a: "Me preguntó ^qué quería^.", ex: "«¿Qué quieres?», preguntó. → Me preguntó qué quería.", ko: "뭘 원하는지 물었어요.", n: "«qué»에는 악센트를 꼭 — «que»면 «~라고»가 돼요" },
+          { v: "«¿Cuándo llegas?»", m: "언제 도착하는지 물었어요", s: "의문사 질문", a: "Me preguntó ^cuándo llegaba^.", ex: "«¿Cuándo llegas?», preguntó. → Me preguntó cuándo llegaba.", ko: "언제 도착하는지 물었어요.", n: "현재 «llegas» → 선과거 «llegaba»" },
+          { v: "«¿Cómo estás?»", m: "어떻게 지내는지 물었어요", s: "의문사 질문", a: "Me preguntó ^cómo estaba^.", ex: "«¿Cómo estás?», preguntó. → Me preguntó cómo estaba.", ko: "어떻게 지내는지 물었어요.", n: "안부 질문도 과거 전달이면 «estaba»" },
+          { v: "«¿Por qué no vienes?»", m: "왜 안 오는지 물었어요", s: "의문사 질문", a: "Me preguntó ^por qué no venía^.", ex: "«¿Por qué no vienes?», preguntó. → Me preguntó por qué no venía.", ko: "왜 안 오는지 물었어요.", n: "«por qué»는 두 낱말 · «porque»(왜냐하면)와 구별" },
+          { v: "«Hoy no puedo»", m: "오늘은 못 온다고 했어요", s: "hoy → ese día", a: "Dijo que ^ese día no podía^.", ex: "«Hoy no puedo», dijo. → Dijo que ese día no podía.", ko: "오늘은 못 온다고 했어요.", n: "«hoy» → «ese día / aquel día» · «puedo» → «podía»" },
+          { v: "«Ayer llovió»", m: "어제 비가 왔다고 했어요", s: "ayer → el día anterior", a: "Dijo que el día anterior ^había llovido^.", ex: "«Ayer llovió todo el día», dijo. → Dijo que el día anterior había llovido todo el día.", ko: "전날 하루 종일 비가 왔다고 했어요.", n: "«ayer» → «el día anterior» · 점과거 → 과거완료" },
+          { v: "«Aquí estoy»", m: "거기 있다고 했어요", s: "aquí → allí", a: "Dijo que ^estaba allí^.", ex: "«Aquí estoy», dijo. → Dijo que estaba allí.", ko: "거기 있다고 했어요.", n: "말한 자리와 옮기는 자리가 다르면 «aquí» → «allí»" },
+          { v: "«Este es mi libro»", m: "그게 자기 책이라고 했어요", s: "este → ese", a: "Dijo que ^ese era su libro^.", ex: "«Este es mi libro», dijo. → Dijo que ese era su libro.", ko: "그게 자기 책이라고 했어요.", n: "«este» → «ese / aquel» · «mi» → «su»" },
+          { v: "«Estoy cansado»", m: "피곤하다고 했어요", s: "상태 → 선과거", a: "Dijo que ^estaba^ cansado.", ex: "«Estoy cansado», dijo. → Dijo que estaba cansado.", ko: "피곤하다고 했어요.", n: "상태도 시제를 따라 내려가요 — «estoy» → «estaba»" },
+          { v: "«Ya se lo dije»", m: "이미 말했다고 했어요", s: "점과거 → 과거완료", a: "Dijo que ya se lo ^había dicho^.", ex: "«Ya se lo dije», dijo. → Dijo que ya se lo había dicho.", ko: "이미 그에게 말했다고 했어요.", n: "«decir»의 과거분사는 불규칙 «dicho»" },
+          { v: "«No lo sé»", m: "모른다고 했어요", s: "현재 → 선과거", a: "Dijo que no lo ^sabía^.", ex: "«No lo sé», dijo. → Dijo que no lo sabía.", ko: "모른다고 했어요.", n: "«saber»의 선과거는 규칙형 «sabía»" },
+          { v: "«Cuando era niño, vivía aquí»", m: "어릴 때 여기 살았다고 했어요", s: "이미 과거층은 그대로", a: "Dijo que cuando era niño ^vivía allí^.", ex: "«Cuando era niño, vivía aquí», dijo. → Dijo que cuando era niño vivía allí.", ko: "어릴 때 여기 살았다고 했어요.", n: "선과거는 더 내려갈 곳이 없어 그대로 · «aquí»만 «allí»로" },
+          { v: "«Llego tarde»", m: "늦는다고 알려 줬어요", s: "avisar de que", a: "Me avisó de que ^llegaba^ tarde.", ex: "«Llego tarde», me avisó. → Me avisó de que llegaba tarde.", ko: "늦는다고 미리 알려 줬어요.", n: "«avisar de que»는 사실을 알릴 때 — 뒤는 직설법" },
+          { v: "«Te ayudo»", m: "도와주겠다고 약속했어요", s: "prometer que", a: "Me prometió que me ^ayudaría^.", ex: "«Te ayudo con la mudanza», dijo. → Me prometió que me ayudaría con la mudanza.", ko: "이사 도와주겠다고 약속했어요.", n: "약속은 «prometer que» · 현재가 가리키는 미래는 조건형 «ayudaría»" }
+        ],
+        quiz: [
+          {
+            text: "Ayer dijo que (venir, él) {} en ese momento y que ya (terminar, él) {} el informe.",
+            answers: [["venía"], ["había terminado"]],
+            options: [["venía", "viene", "vendría", "viniera"], ["había terminado", "ha terminado", "terminó", "terminaría"]],
+            hint: "전달 동사가 «dijo»(과거)예요. 현재는 선과거로, 현재완료는 과거완료로 내려가요.",
+            expl: "venía — 현재 → 선과거 · había terminado — 현재완료 → 과거완료"
+          },
+          {
+            text: "Me preguntó si (venir, yo) {} a la fiesta y dónde (vivir, yo) {} ahora.",
+            answers: [["venía"], ["vivía"]],
+            options: [["venía", "vengo", "vendría", "viniera"], ["vivía", "vivo", "viviría", "viviera"]],
+            hint: "«si» 질문과 의문사 질문 모두 시제를 한 칸 내려요. 의문사 뒤는 평서문 어순이에요.",
+            expl: "preguntó si venía · preguntó dónde vivía — «si vengo»·«dónde vivo» ✗"
+          },
+          {
+            text: "«¡Ven a las ocho y no llegues tarde!» → Me dijo que (venir, él) {} a las ocho y que no (llegar, él) {} tarde.",
+            answers: [["viniera"], ["llegara"]],
+            options: [["viniera", "venga", "venía", "vendría"], ["llegara", "llegue", "llegaba", "llegaría"]],
+            hint: "부탁·명령을 과거에 전달하면 «que + 접속법 과거»예요. 긍정이든 부정이든 같아요.",
+            expl: "viniera · llegara — «ven»과 «no llegues»가 모두 접속법 과거로"
+          },
+          {
+            text: "Dijo que me (llamar, él) {} más tarde y que (ir, él) {} a buscarme a la oficina.",
+            answers: [["llamaría"], ["iría"]],
+            options: [["llamaría", "llamará", "llamaba", "llamara"], ["iría", "irá", "iba", "fuera"]],
+            hint: "과거 전달에서 단순미래는 조건형(-ría)으로 내려가요.",
+            expl: "llamaría · iría — «llamará»·«irá»는 지금도 유효한 미래라 직접화법이 돼요"
+          },
+          {
+            text: "«Hoy no puedo; mañana te ayudo» → Dijo que {} día no {} y que al día siguiente me ayudaría.",
+            answers: [["ese"], ["podía"]],
+            options: [["ese", "este", "hoy", "aquel entonces"], ["podía", "puedo", "podría", "pudiera"]],
+            hint: "«hoy»는 «ese día / aquel día»로, «puedo»는 선과거로 바뀌어요.",
+            expl: "ese día no podía — hoy → ese día · puedo → podía"
+          },
+          {
+            text: "«Ayer lo vi en el mercado; ahora está en casa» → Dijo que {} día anterior lo había visto en el mercado y que {} momento estaba en casa.",
+            answers: [["el"], ["en ese"]],
+            options: [["el", "ese", "aquel", "un"], ["en ese", "en este", "en aquel entonces", "ahora"]],
+            hint: "«ayer» → el día anterior, «ahora» → en ese momento예요.",
+            expl: "el día anterior había visto · en ese momento estaba — «ayer»·«ahora»를 그대로 두면 언제인지 알 수 없어요"
+          },
+          {
+            text: "«Aquí tengo este informe» → Dijo que {} tenía {} informe.",
+            answers: [["allí"], ["ese"]],
+            options: [["allí", "aquí", "acá", "ahí mismo"], ["ese", "este", "aquel mismo", "mi"]],
+            hint: "장소 «aquí»는 «allí», 지시어 «este»는 «ese / aquel»로 바뀌어요.",
+            expl: "allí tenía ese informe — aquí → allí · este → ese"
+          },
+          {
+            text: "Dice que (estar, él) {} ocupado hoy, pero ayer dijo que (tener, él) {} tiempo el sábado.",
+            answers: [["está"], ["tenía"]],
+            options: [["está", "estaba", "esté", "estaría"], ["tenía", "tiene", "tendría", "tuviera"]],
+            hint: "전달 동사가 현재(dice)면 뒤 시제는 그대로, 과거(dijo)면 한 칸 내려요.",
+            expl: "dice que está — 그대로 유지 · dijo que tenía — 현재 → 선과거"
+          },
+          {
+            text: "Me preguntó {} venía yo solo a la cena y {} habíamos quedado al final.",
+            answers: [["si"], ["dónde"]],
+            options: [["si", "que", "qué", "como"], ["dónde", "donde", "adónde", "cuándo"]],
+            hint: "예/아니오 질문은 «si», 의문사 질문은 의문사를 그대로 써요.",
+            expl: "preguntó si venía · preguntó dónde habíamos quedado — «que venía» ✗"
+          },
+          {
+            text: "«No llegues tarde y llámame al llegar» → Me pidió que no (llegar, tú) {} tarde y que la (llamar, tú) {} al llegar.",
+            answers: [["llegara"], ["llamara"]],
+            options: [["llegara", "llegue", "llegaba", "llegaría"], ["llamara", "llame", "llamaba", "llamaría"]],
+            hint: "한 문장에 명령이 둘이면 둘 다 «que + 접속법 과거»로 바꿔요.",
+            expl: "no llegara · la llamara — «no llegues»·«llámame»가 모두 접속법 과거로"
+          }
+        ]
+      }
 
     },
     upcoming: [
-      { n: 29, t: "새 진도 — 다음 주제", ex: "화요일 12월 15일 · 새 진도" },
       { n: 30, t: "1~29일차 누적 복습", ex: "수요일 12월 16일 · 복습" },
-      { n: 31, t: "1~30일차 누적 복습", ex: "목요일 12월 17일 · 복습" }
+      { n: 31, t: "1~30일차 누적 복습", ex: "목요일 12월 17일 · 복습" },
+      { n: 32, t: "새 진도 — 다음 주제", ex: "금요일 12월 18일 · 새 진도" }
     ]
   };
 
@@ -6359,6 +6464,137 @@
     ["tener ganas de", "~하고 싶다 (기대)"]
   ];
 
+  /* 29일차 전달 동사 표 */
+  var T29_SAY = {
+    cols: [
+      { h: "전달 동사", s: "" },
+      { h: "형태", s: "" },
+      { h: "뒤 절 시제", s: "" }
+    ],
+    rows: [
+      ["현재 · 현재완료", "dice que · ha dicho que", "들은 시제 ^그대로^"],
+      ["과거", "dijo que · contó · preguntó", "한 칸 ^뒤로^"],
+      ["기준", "«지금 말하는 중» ↔ «그때 말했다»", "동사 하나로 ^갈려요^"]
+    ]
+  };
+
+  var T29_BACK = {
+    cols: [
+      { h: "직접화법", s: "" },
+      { h: "간접화법", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["^현재^", "^선과거^", "viene → venía"],
+      ["^현재완료^", "^과거완료^", "ha venido → había venido"],
+      ["^점과거^", "^과거완료^", "vino → había venido"],
+      ["^단순미래^", "^조건형^", "vendrá → vendría"],
+      ["^ir a^ + 원형", "^iba a^ + 원형", "va a venir → iba a venir"],
+      ["^접속법 현재^ · 명령형", "^접속법 과거^", "venga · ven → viniera"],
+      ["이미 과거층", "그대로", "venía · había vivido · viviría · viviera"]
+    ]
+  };
+
+  var T29_ASK = {
+    cols: [
+      { h: "무엇을 전하나", s: "" },
+      { h: "틀", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["Yes/No 질문", "me preguntó ^si^", "¿Vienes? → preguntó si venía"],
+      ["의문사 질문", "me preguntó ^qué · dónde · cuándo · cómo^", "¿Dónde vives? → preguntó dónde vivía"],
+      ["의문사 어순", "^평서문 어순^ · 물음표 없음", "dónde vivía ✓ / vivía dónde ✗"],
+      ["부탁 · 명령", "me dijo · me pidió ^que^ + 접속법 과거", "¡Ven! → me dijo que viniera"],
+      ["충고 · 청유", "me aconsejó · me pidió que + 접속법 과거", "«Descansa» → me aconsejó que descansara"]
+    ]
+  };
+
+  var T29_WH = {
+    cols: [
+      { h: "의문사", s: "" },
+      { h: "직접화법", s: "" },
+      { h: "간접화법", s: "" }
+    ],
+    rows: [
+      ["qué", "¿Qué quieres?", "preguntó qué quería"],
+      ["dónde", "¿Dónde vives?", "preguntó dónde vivía"],
+      ["cuándo", "¿Cuándo llegas?", "preguntó cuándo llegaba"],
+      ["cómo", "¿Cómo estás?", "preguntó cómo estaba"],
+      ["quién", "¿Quién es?", "preguntó quién era"],
+      ["por qué", "¿Por qué no vienes?", "preguntó por qué no venía"]
+    ]
+  };
+
+  var T29_TIME = {
+    cols: [
+      { h: "직접화법", s: "" },
+      { h: "간접화법", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["^hoy^", "^ese día · aquel día^", "«Hoy no puedo» → dijo que ese día no podía"],
+      ["^ayer^", "^el día anterior^", "«Ayer llovió» → dijo que el día anterior había llovido"],
+      ["^mañana^", "^al día siguiente^", "«Vengo mañana» → dijo que venía al día siguiente"],
+      ["^ahora^", "^en ese momento · entonces^", "«Ahora estoy ocupado» → dijo que en ese momento estaba ocupado"],
+      ["^aquí^", "^allí^", "«Aquí estoy» → dijo que estaba allí"],
+      ["^este^", "^ese · aquel^", "«Este es mi libro» → dijo que ese era su libro"]
+    ]
+  };
+
+  var T29_STEP = {
+    cols: [
+      { h: "순서", s: "" },
+      { h: "할 일", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["① 전달 동사", "dijo · preguntó · pidió", "«말했다»를 먼저 골라요"],
+      ["② 시제 한 칸", "현재 → 선과거", "viene → venía"],
+      ["③ 대명사 · 지시어", "yo → él/ella · mi → su", "«mi casa» → su casa"],
+      ["④ 시간 · 장소", "hoy → ese día · aquí → allí", "«mañana» → al día siguiente"]
+    ]
+  };
+
+  var T29_TRAP = {
+    cols: [
+      { h: "틀린 말", s: "" },
+      { h: "바른 말", s: "" },
+      { h: "왜", s: "" }
+    ],
+    rows: [
+      ["Dijo que viene mañana.", "^Dijo que venía al día siguiente.^", "과거 전달 → 시제 한 칸"],
+      ["Me preguntó si vienes.", "^Me preguntó si venías.^", "«si» 뒤도 시제 일치"],
+      ["Me preguntó dónde vives.", "^Me preguntó dónde vivías.^", "의문사 + 평서문 어순 · 시제"],
+      ["Me dijo que vengas.", "^Me dijo que vinieras.^", "과거 전달의 부탁 → 접속법 과거"],
+      ["Dijo que lo hará luego.", "^Dijo que lo haría luego.^", "미래 → 조건형"],
+      ["Dijo que lo hice ayer.", "^Dijo que lo había hecho el día anterior.^", "점과거 → 과거완료 + 시간 표현"]
+    ]
+  };
+
+  var VOCAB29 = [
+    ["contar que", "~라고 이야기하다 (구어)"],
+    ["comentar que", "~라고 언급하다"],
+    ["señalar que", "~라고 지적하다"],
+    ["añadir que", "~라고 덧붙이다"],
+    ["avisar de que", "~라고 미리 알리다"],
+    ["advertir que", "~라고 경고하다"],
+    ["recordar que", "~라고 상기시키다"],
+    ["insistir en que", "~라고 거듭 말하다 (+ 접속법)"],
+    ["pedir que", "~해 달라고 부탁하다 (+ 접속법)"],
+    ["rogar que", "~해 달라고 간청하다 (+ 접속법)"],
+    ["preguntar si", "~인지 묻다"],
+    ["responder que", "~라고 대답하다"],
+    ["negar que", "~을 부인하다 (+ 접속법)"],
+    ["admitir que", "~을 인정하다 (+ 직설법)"],
+    ["prometer que", "~하겠다고 약속하다"],
+    ["explicar que", "~라고 설명하다"],
+    ["según él / ella", "그(녀)에 따르면"],
+    ["al parecer", "듣자 하니 · 보아하니"],
+    ["al día siguiente", "다음 날 (간접 전달)"],
+    ["en aquel momento", "그때 · 그 순간 (간접 전달)"]
+  ];
+
   function sixTableHTML(cols, rows) {
     return flatTableHTML(cols, rows).replace(
       'class="conj tight flat"',
@@ -7475,6 +7711,30 @@
       h += aheadHTML("5", "실전 어휘·표현 20개 — 시간 · 조건 · 태도", "이야기의 때를 잡아 주는 시간 표현과, 조건·태도를 나타내는 표현 20개예요. «en aquel entonces»는 선과거와, «tan pronto como»는 접속법 현재와 짝을 이뤄요. 소리 내어 두 번씩 읽어 보세요.",
         vocabHTML(VOCAB28) +
         '<div class="tip"><b>과거를 여는 말</b> · «en aquel entonces · por aquel entonces · en aquella época»는 모두 선과거와 잘 어울려요.<br><b>미래를 여는 말</b> · «dentro de poco» · «a partir de» · «desde entonces».<br><b>조건의 두 얼굴</b> · «siempre que»(조건이면 언제나) · «a no ser que»(~하지 않는 한) — 뒤에 접속법이 와요.<br><b>aunque</b> · 사실이면 직설법(«aunque llueve»), 가정이면 접속법(«aunque llueva»).<br><b>태도 표현</b> · «dar por hecho»(당연하게 여기다) · «tener en cuenta»(고려하다) · «ser capaz de»(해내다).<br><b>다음 진도</b> · 화요일 12월 15일 29일차는 새 진도예요. 오늘은 1~27일차 약점만 정리하고 마무리해요.</div>');
+
+    } else if (state.day === "d29") {
+      h += aheadHTML("1", "전달 동사가 시제의 기준 — 한 칸 뒤로 물리기", "남의 말을 옮길 때는 «언제 들었는지»가 기준이에요. 전달 동사가 현재·현재완료(dice · ha dicho)면 들은 시계가 아직 지금이라 시제를 그대로 두고, 과거(dijo · contó · preguntó)면 그때의 말이라 인용문 안의 시제를 한 칸 뒤로 물려요. 아래 표 두 개가 오늘의 뼈대예요.",
+        flatTableHTML(T29_SAY.cols, T29_SAY.rows) +
+        flatTableHTML(T29_BACK.cols, T29_BACK.rows) +
+        '<div class="tip"><b>현재 → 선과거</b> · «Vengo ahora» → Dijo que venía en ese momento.<br><b>현재완료 → 과거완료</b> · «He terminado» → Dijo que había terminado.<br><b>점과거 → 과거완료</b> · «Lo hice ayer» → Dijo que lo había hecho el día anterior.<br><b>미래 → 조건형</b> · «Te llamaré» → Dijo que me llamaría · «-ría»는 과거에서 바라본 미래예요.<br><b>ir a + 원형</b> · «Voy a salir» → Dijo que iba a salir — 말로 옮길 때는 «iría a salir»보다 «iba a salir»가 자연스러워요.<br><b>명령 → 접속법 과거</b> · «¡Ven!» → Dijo que viniera · «que viene»·«que venga» ✗<br><b>이미 과거층은 그대로</b> · «Era tarde» → Dijo que era tarde · 선과거·과거완료·조건형·접속법 과거는 더 내려갈 곳이 없어요.</div>');
+
+      h += aheadHTML("2", "질문·부탁·명령 — «si» · 의문사 · «que + 접속법»", "질문과 부탁은 전달 동사만 바꿔서는 안 되고 «연결어»가 달라져요. 예/아니오 질문은 «si», 의문사 질문은 의문사를 그대로 두되 어순을 평서문으로 바꾸고, 부탁·명령은 «que + 접속법 과거»로 옮겨요. 물음표와 느낌표는 간접화법에서 사라져요.",
+        flatTableHTML(T29_ASK.cols, T29_ASK.rows) +
+        flatTableHTML(T29_WH.cols, T29_WH.rows) +
+        '<div class="tip"><b>si = «~인지»</b> · Me preguntó si venía. — «si»를 «que»로 쓰면 «~라고 물었다»가 되어 어색해요.<br><b>의문사 어순</b> · Me preguntó dónde vivía («vivía dónde» ✗) · Me preguntó qué quería.<br><b>악센트</b> · qué · dónde · cuándo · cómo · quién · cuánto · por qué — 의문사에는 악센트를 꼭 찍어요.<br><b>부탁</b> · Me pidió que lo terminara ese día · «pedir que» 뒤는 접속법.<br><b>명령</b> · «¡Ven!» → Me dijo que viniera · «No llegues tarde» → Me pidió que no llegara tarde — 긍정·부정 모두 접속법 과거.<br><b>충고</b> · «Descansa» → Me aconsejó que descansara.</div>');
+
+      h += aheadHTML("3", "시간·장소·지시어도 같이 옮기기", "말한 자리와 옮기는 자리가 다르면 «hoy · ayer · mañana · aquí»도 함께 바꿔야 해요. 시제만 내리고 «mañana»를 그대로 두면 그 «내일»이 언제인지 알 수 없게 돼요. 표의 여섯 짝만 익히면 오늘 퀴즈의 시간 문제는 다 풀려요.",
+        flatTableHTML(T29_TIME.cols, T29_TIME.rows) +
+        '<div class="tip"><b>대명사도 옮겨요</b> · «Te ayudo» → Dijo que me ayudaba · «mi casa» → su casa.<br><b>오고 가기</b> · «Voy a tu casa» → Dijo que iría a mi casa — «venir»은 듣는 사람 쪽으로 오는 말이라 «ir»로 바꿔요.<br><b>가져오기</b> · «Te traigo el libro» → Dijo que me llevaba el libro.<br><b>같은 날 바로 옮기면</b> · «hoy»를 그대로 써도 돼요 — Me dijo hoy que está ocupado.<br><b>세트로 외우기</b> · hoy ↔ ese día · ayer ↔ el día anterior · mañana ↔ al día siguiente · ahora ↔ en ese momento.</div>');
+
+      h += aheadHTML("4", "자주 틀리는 말 → 바른 말", "직접화법을 그대로 옮기면 어색한 문장이 돼요. 첫 표는 옮길 때 확인할 네 단계, 둘째 표는 시험에 자주 나오는 틀린 문장이에요. <b>왼쪽 칸이 틀린 말</b>이고 오른쪽 칸이 바른 말이니, 먼저 왼쪽을 읽고 무엇이 틀렸는지 찾아보세요.",
+        flatTableHTML(T29_STEP.cols, T29_STEP.rows) +
+        flatTableHTML(T29_TRAP.cols, T29_TRAP.rows) +
+        '<div class="tip"><b>전달 동사 네 가지</b> · decir que(말하다) · contar que(이야기하다) · preguntar si(묻다) · pedir que(부탁하다).<br><b>사실은 직설법</b> · avisar de que · recordar que · admitir que는 사실을 전하니 직설법이 와요.<br><b>부인·요구는 접속법</b> · negar que · insistir en que · pedir que 뒤는 접속법.<br><b>según él</b> · «Según él, era tarde»처럼 «~에 따르면»은 직설법이에요.<br><b>3단 확인</b> · ① 전달 동사가 과거인가 ② 시제를 한 칸 내렸나 ③ 시간·장소 표현도 바꿨나.</div>');
+
+      h += aheadHTML("5", "실전 어휘·표현 20개 — 전하고 묻고 약속하기", "말을 옮길 때 쓰는 전달 표현 20개예요. «contar · comentar · señalar»는 이야기를 이어 갈 때, «pedir · insistir · rogar que»는 부탁할 때 써요. 뒤에 접속법이 오는 표현과 직설법이 오는 표현을 갈라서 소리 내어 읽어 보세요.",
+        vocabHTML(VOCAB29) +
+        '<div class="tip"><b>이야기 이어 가기</b> · comentar · señalar · añadir · explicar que — 모두 «~라고 말을 보태다»예요.<br><b>사실 vs 요구</b> · admitir que + 직설법 ↔ negar que + 접속법 · «Admitió que era tarde» / «Negó que fuera tarde».<br><b>듣고 전하기</b> · «según él» · «al parecer» · «me han dicho que…» — 출처를 밝히면 말이 부드러워져요.<br><b>간접 전달의 시간</b> · al día siguiente · el día anterior · en aquel momento · desde entonces.<br><b>다음 진도</b> · 수요일 12월 16일 30일차는 1~29일차 누적 복습이에요. 오늘 배운 간접화법을 내일 복습에서 다시 만나요.</div>');
 
     }
 
