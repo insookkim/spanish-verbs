@@ -105,6 +105,10 @@
   table.conj.six th,table.conj.six td{padding:7px 2px}
   table.conj.six td:first-child{white-space:nowrap;font-size:12px;letter-spacing:-.02em}
 
+  /* 35일차: 불규칙 6동사 6시제 표 (긴 활용형에 맞춰 여백·글자 조정) */
+  table.conj.six.d35 td{font-size:11px;padding:7px 1px;letter-spacing:-.02em}
+  table.conj.six.d35 td:first-child{font-size:10.5px}
+
   /* 33일차: 재귀·복합 동사 6시제 표 (긴 활용형에 맞춰 여백·글자 조정) */
   table.conj.six.d33 td{font-size:11px;padding:7px 1px;letter-spacing:-.02em}
   table.conj.six.d33 td:first-child{font-size:10.5px}
@@ -3678,13 +3682,117 @@
             expl: "se vende pan — 단수 명사에 수 일치 · dejó de fumar — dejar de + 원형(점과거)"
           }
         ]
+      },
+      d35: {
+        label: "35일차",
+        date: "2026-12-21",
+        title: "1~34일차 B1 문맥 총점검 · 말하기·쓰기 실전 연습",
+        summary: "월요일 누적 복습이에요. 1~34일차에서 배운 B1 문법을 오늘 하루 문맥·시제·화법·동사구 총점검으로 묶어 말하기·쓰기 실전 연습까지 가요. 문맥과 시간 단서로 현재·진행·현재완료·점과거·선과거·미래·조건형·접속법을 고르는 결정표로 시작해, 변화 동사 5총사(ponerse · hacerse · volverse · quedarse · llegar a ser)와 se가 붙으면 뜻이 달라지는 재귀동사 8쌍·재귀대명사 어순, 간접화법 시제 이동·질문 어순·부탁·시간·장소 변환, si 조건문 4유형과 cuando 세 갈래, B1 핵심 동사구와 수동·비인칭 se·ser/estar + 과거분사 구분, 자주 틀리는 말 6개 클리닉, 핵심 불규칙 6동사(hacer · tener · poder · decir · ir · ponerse)의 6시제 표를 차례로 점검해요. 실전 어휘 20개로 말하기·쓰기 표현을 챙긴 뒤 플래시카드 24장과 혼합 퀴즈 10문제(20빈칸)로 마무리해요.",
+        cards: [
+          { v: "Ahora mismo ___ la cena. (preparar, yo)", m: "지금 저녁을 준비하고 있어요", s: "진행형 ①", a: "Ahora mismo ^estoy preparando^ la cena.", ex: "Ahora mismo estoy preparando la cena.", ko: "지금 저녁을 준비하고 있어요.", n: "«ahora mismo» → estar + -ndo(현재진행형)" },
+          { v: "Hoy ___ tres cafés. (tomar, yo)", m: "오늘 커피 세 잔 마셨어요", s: "현재완료 ②", a: "Hoy ^he tomado^ tres cafés.", ex: "Hoy he tomado tres cafés.", ko: "오늘 커피 세 잔 마셨어요.", n: "«hoy · ya» → 현재완료 — haber + 과거분사" },
+          { v: "Ayer ___ a Marta en el mercado. (ver, yo)", m: "어제 시장에서 마르타를 봤어요", s: "점과거 ③", a: "Ayer ^vi^ a Marta en el mercado.", ex: "Ayer vi a Marta en el mercado.", ko: "어제 시장에서 마르타를 봤어요.", n: "«ayer»는 끝난 사건 → 점과거 · ver → vi(악센트 없음)" },
+          { v: "Cuando ___ niño, jugaba al fútbol. (ser, yo)", m: "어릴 때 축구를 하곤 했어요", s: "선과거 ④", a: "Cuando ^era^ niño, jugaba al fútbol.", ex: "Cuando era niño, jugaba al fútbol.", ko: "어릴 때 축구를 하곤 했어요.", n: "«cuando era niño» — 과거 배경·습관은 선과거" },
+          { v: "Cenaba cuando ___ el teléfono. (sonar)", m: "저녁 먹는데 전화가 울렸어요", s: "배경 vs 사건 ⑤", a: "Cenaba cuando ^sonó^ el teléfono.", ex: "Cenaba cuando sonó el teléfono.", ko: "저녁을 먹고 있는데 전화가 울렸어요.", n: "흐르는 배경은 선과거(cenaba) · 끼어든 사건은 점과거(sonó)" },
+          { v: "Mañana ___ a llamarte. (ir, yo)", m: "내일 전화할게요", s: "미래 ⑥", a: "Mañana ^voy^ a llamarte.", ex: "Mañana voy a llamarte.", ko: "내일 전화할게요.", n: "«mañana» → ir a + 원형(가까운 미래) · 단순미래 «te llamaré»도 가능" },
+          { v: "Espero que ___ bien. (estar, tú)", m: "몸이 괜찮길 바라요", s: "접속법 현재 ⑦", a: "Espero que ^estés^ bien.", ex: "Espero que estés bien.", ko: "몸이 괜찮길 바라요.", n: "주절이 현재 + 소망·감정 → 접속법 현재" },
+          { v: "Quería que ___ a la fiesta. (venir, tú)", m: "파티에 오길 바랐어요", s: "접속법 과거 ⑧", a: "Quería que ^vinieras^ a la fiesta.", ex: "Quería que vinieras a la fiesta.", ko: "네가 파티에 오길 바랐어요.", n: "주절이 과거(quería) → 접속법 과거 · «vinieses»도 가능" },
+          { v: "«Te llamaré» → Dijo que me ___ al día siguiente. (llamar)", m: "다음 날 전화하겠다고 했어요", s: "간접화법 ⑨", a: "Dijo que me ^llamaría^ al día siguiente.", ex: "«Te llamaré», dijo. → Dijo que me llamaría al día siguiente.", ko: "다음 날 전화하겠다고 했어요.", n: "미래 → 조건형(-ría) + mañana → al día siguiente" },
+          { v: "Con tanto trabajo se ___ loco. (volverse)", m: "일이 너무 많아 미쳐 버렸어요", s: "변화 동사 ⑩", a: "Se ^volvió^ loco con tanto trabajo.", ex: "Con tanto trabajo se volvió loco.", ko: "일이 너무 많아 미쳐 버렸어요.", n: "성격·태도의 극적 변화 → volverse(o→ue 부츠)" },
+          { v: "Después de estudiar mucho, llegó a ___ médica. (ser)", m: "공부 끝에 결국 의사가 됐어요", s: "변화 동사 ⑪", a: "Llegó a ^ser^ médica.", ex: "Después de estudiar mucho, llegó a ser médica.", ko: "공부를 많이 한 끝에 결국 의사가 됐어요.", n: "«llegar a ser + 명사» — «llegó a médica» ✗" },
+          { v: "De repente se ___ rojo. (ponerse)", m: "갑자기 얼굴이 빨개졌어요", s: "변화 동사 ⑫", a: "De repente se ^puso^ rojo.", ex: "De repente se puso rojo.", ko: "갑자기 얼굴이 빨개졌어요.", n: "색·감정·몸의 일시적 변화 → ponerse" },
+          { v: "Me ___ ya, nos vemos mañana. (irse)", m: "지금 갈게, 내일 봐", s: "se 쌍 ⑬", a: "Me ^voy^ ya, nos vemos mañana.", ex: "Me voy ya, nos vemos mañana.", ko: "지금 갈게, 내일 봐.", n: "ir(가다) ↔ irse(떠나다 · 가 버리다)" },
+          { v: "¿Te ___ de mi nombre? (acordarse)", m: "내 이름 기억나?", s: "se 쌍 ⑭", a: "¿Te ^acuerdas^ de mi nombre?", ex: "¿Te acuerdas de mi nombre?", ko: "내 이름 기억나?", n: "acordarse de + 명사 · o→ue 부츠(te acuerdas)" },
+          { v: "Se ___ a firmar el contrato. (negarse)", m: "계약서에 서명하기를 거절했어요", s: "se 쌍 ⑮", a: "Se ^negó^ a firmar el contrato.", ex: "Se negó a firmar el contrato.", ko: "계약서에 서명하기를 거절했어요.", n: "negarse a + 원형 · e→ie 부츠(se niega)" },
+          { v: "¡___ el paraguas! (llevarse, tú)", m: "우산 챙겨!", s: "대명사 어순 ⑯", a: "¡^Llévate^ el paraguas!", ex: "¡Llévate el paraguas, va a llover!", ko: "비 온대, 우산 챙겨!", n: "긍정 명령은 동사 뒤에 붙임 · lleva + te = llévate(악센트 유지)" },
+          { v: "«Estoy ocupado» → Dijo que ___ ocupado.", m: "바쁘다고 했어요", s: "간접화법 ⑰", a: "Dijo que ^estaba^ ocupado.", ex: "«Estoy ocupado», dijo. → Dijo que estaba ocupado.", ko: "바쁘다고 했어요.", n: "과거 전달 → 현재를 선과거로 한 칸" },
+          { v: "«¿Dónde vives?» → Me preguntó dónde ___.", m: "어디 사는지 물었어요", s: "간접화법 ⑱", a: "Me preguntó dónde ^vivía^.", ex: "«¿Dónde vives?», preguntó. → Me preguntó dónde vivía.", ko: "어디에 사는지 물었어요.", n: "의문사 + 평서문 어순 · «vivía dónde» ✗" },
+          { v: "«¡Ven!» → Me pidió que ___.", m: "오라고 부탁했어요", s: "간접화법 ⑲", a: "Me pidió que ^viniera^.", ex: "«¡Ven!», dijo. → Me pidió que viniera.", ko: "«와!»라고 해서 오라고 했어요.", n: "pidió que + 접속법 과거 · «viniese»도 같은 뜻" },
+          { v: "Si ___ tiempo, iría contigo. (tener, yo)", m: "시간이 있다면 너랑 갈 텐데", s: "si 조건문 ⑳", a: "Si ^tuviera^ tiempo, iría contigo.", ex: "Si tuviera tiempo, iría contigo.", ko: "시간이 있다면 너랑 갈 텐데.", n: "현재 사실의 반대 → si + 접속법 과거 · «tuviese»도 가능" },
+          { v: "Si me ___ avisado, habría esperado. (haber, tú)", m: "미리 알려 줬더라면 기다렸을 텐데", s: "si 조건문 ㉑", a: "Si me ^hubieras^ avisado, habría esperado.", ex: "Si me hubieras avisado, habría esperado.", ko: "미리 알려 줬더라면 기다렸을 텐데요.", n: "접속법 과거완료(hubiera + 분사) → habría + 분사 · «hubieses»도 가능" },
+          { v: "Cuando ___ a casa, avísame. (llegar, tú)", m: "집에 도착하면 알려 줘", s: "cuando ㉒", a: "Cuando ^llegues^ a casa, avísame.", ex: "Cuando llegues a casa, avísame.", ko: "집에 도착하면 알려 줘.", n: "아직 안 온 미래 → 접속법 현재 · «cuando llegas» ✗" },
+          { v: "Llevo dos años ___ aquí. (trabajar)", m: "2년째 여기서 일하고 있어요", s: "동사구 ㉓", a: "Llevo dos años ^trabajando^ aquí.", ex: "Llevo dos años trabajando aquí.", ko: "2년째 여기서 일하고 있어요.", n: "llevar + 기간 + -ndo — «…째 ~하고 있다»" },
+          { v: "En esta tienda se ___ pan fresco. (vender)", m: "이 가게에서는 갓 구운 빵을 팔아요", s: "수동 se ㉔", a: "En esta tienda se ^vende^ pan fresco.", ex: "En esta tienda se vende pan fresco todas las mañanas.", ko: "이 가게에서는 매일 아침 갓 구운 빵을 팔아요.", n: "«pan»이 단수 → se vende · 복수면 se venden" }
+        ],
+        quiz: [
+          {
+            text: "Hoy (ver, yo) {} a Luis en la oficina, pero ayer (quedarse, yo) {} en casa todo el día.",
+            answers: [["he visto"], ["me quedé"]],
+            options: [["he visto", "vi", "veía", "vería"], ["me quedé", "me quedo", "me quedaba", "me quedaré"]],
+            hint: "«hoy»는 오늘과 이어진 일 → 현재완료, «ayer»는 끝난 사건 → 점과거예요. «quedarse»는 «me-»가 동사 앞에 와요.",
+            expl: "he visto — hoy → 현재완료(haber + 과거분사) · me quedé — ayer → 점과거 · quedarse(머무르다)"
+          },
+          {
+            text: "Cuando (ser, yo) {} niño, (jugar, yo) {} al fútbol todos los días.",
+            answers: [["era"], ["jugaba"]],
+            options: [["era", "fui", "estaba", "sea"], ["jugaba", "jugué", "juego", "jugaría"]],
+            hint: "«cuando era niño»처럼 과거 배경·습관은 선과거예요. jugar는 규칙 -ar 선과거 «jugaba»예요.",
+            expl: "era · jugaba — 과거의 배경·습관은 선과거(cuando + 선과거)"
+          },
+          {
+            text: "El año pasado (irse, ella) {} a Madrid y allí (hacerse) {} médica.",
+            answers: [["se fue"], ["se hizo"]],
+            options: [["se fue", "se iba", "se va", "se vaya"], ["se hizo", "se ponía", "se puso", "se hace"]],
+            hint: "«el año pasado»는 끝난 사건 → 점과거. «떠나다»는 irse, 직업·신분 변화는 hacerse예요.",
+            expl: "se fue — irse(떠나다) 점과거 · se hizo médica — hacerse(노력·시간을 들인 신분)"
+          },
+          {
+            text: "¿(acordarse, tú) {} de su nombre? Yo no (olvidarse, yo) {} de su cara.",
+            answers: [["te acuerdas"], ["me olvido"]],
+            options: [["te acuerdas", "te acordé", "te acordarás", "acuerdas"], ["me olvido", "me olvidé", "olvido", "me olvidaba"]],
+            hint: "«기억하다»는 acordarse de, «깜빡하다»는 olvidarse de — «de»를 빼먹지 마세요. 지금의 상태예요.",
+            expl: "te acuerdas de — acordarse de(현재, o→ue 부츠) · me olvido de — olvidarse de(현재)"
+          },
+          {
+            text: "Espero que (estar, tú) {} bien y que (venir, tú) {} a la cena.",
+            answers: [["estés"], ["vengas"]],
+            options: [["estés", "estás", "estarás", "estabas"], ["vengas", "vienes", "vendrás", "vinieras"]],
+            hint: "주절이 현재(espero)이고 소망을 나타내니 접속법 현재 — estar → estés, venir → vengas예요.",
+            expl: "estés · vengas — espero que + 접속법 현재(estar · venir 불규칙 어간)"
+          },
+          {
+            text: "«Mañana iré a la playa» → Dijo que (ir, él) {} a la playa {} día siguiente.",
+            answers: [["iría"], ["al"]],
+            options: [["iría", "iba", "va", "vaya"], ["al", "el", "del", "un"]],
+            hint: "과거 전달 «dijo»면 미래 → 조건형(-ría)이고, «mañana»는 «al día siguiente»로 바꿔요.",
+            expl: "iría — 미래 → 조건형 · al día siguiente — mañana의 간접화법"
+          },
+          {
+            text: "«¿Tienes tiempo?» → Me preguntó {} tenía tiempo; «¡No llegues tarde!» → Me pidió que no (llegar, yo) {} tarde.",
+            answers: [["si"], ["llegara", "llegase"]],
+            options: [["si", "que", "cuando", "cómo"], ["llegara", "llegue", "llegaba", "llegaría"]],
+            hint: "예/아니오 질문은 «si»로 받고, 과거의 부정 명령·부탁은 «pidió que no + 접속법 과거» — «llegara»와 «llegase» 둘 다 맞아요.",
+            expl: "preguntó si tenía · pidió que no llegara(llegase) — 부탁은 접속법 과거"
+          },
+          {
+            text: "Si (tener, yo) {} tiempo, iría contigo; si me hubieras avisado, (esperar, yo) {}.",
+            answers: [["tuviera", "tuviese"], ["habría esperado"]],
+            options: [["tuviera", "tengo", "tendría", "tenga"], ["habría esperado", "había esperado", "esperaría", "esperaba"]],
+            hint: "현재 사실의 반대 «si» 뒤는 접속법 과거(«-ra/-se»), 과거 후회 «si … hubieras avisado»의 주절은 habría + 과거분사예요.",
+            expl: "si tuviera(tuviese) tiempo — 접속법 과거 · habría esperado — habría + 과거분사"
+          },
+          {
+            text: "Cuando (llegar, tú) {} a casa, (ponerse, tú) {} el abrigo.",
+            answers: [["llegues"], ["ponte"]],
+            options: [["llegues", "llegas", "llegarás", "llegaras"], ["ponte", "te pones", "te pongas", "ponerte"]],
+            hint: "아직 안 온 미래의 «cuando» 뒤는 접속법 현재, 긍정 명령은 동사 뒤에 대명사를 붙여요 — poner + te = ponte(«pónte» ✗).",
+            expl: "cuando llegues — 미래의 일 · ponte el abrigo — 긍정 명령 + 대명사 어순"
+          },
+          {
+            text: "En esta tienda se (vender) {} pisos, y llevo dos años (trabajar) {} aquí.",
+            answers: [["venden"], ["trabajando"]],
+            options: [["venden", "vende", "vendía", "venderían"], ["trabajando", "trabajar", "trabajo", "trabajado"]],
+            hint: "«pisos»는 복수 명사라 수동 se도 복수 «se venden»이에요. «llevar + 기간 + -ndo»는 «…째 ~하고 있다»예요.",
+            expl: "se venden pisos — 복수 명사에 수 일치 · llevo dos años trabajando — llevar + 기간 + -ndo"
+          }
+        ]
       }
 
     },
     upcoming: [
-      { n: 35, t: "1~34일차 누적 복습", ex: "월요일 12월 21일 · 복습" },
       { n: 36, t: "새 진도 — 다음 주제", ex: "화요일 12월 22일 · 새 진도" },
-      { n: 37, t: "1~36일차 누적 복습", ex: "수요일 12월 23일 · 복습" }
+      { n: 37, t: "1~36일차 누적 복습", ex: "수요일 12월 23일 · 복습" },
+      { n: 38, t: "1~37일차 누적 복습", ex: "목요일 12월 24일 · 복습" }
     ]
   };
 
@@ -7904,6 +8012,228 @@
     ["se vende pan fresco", "갓 구운 빵을 팔아요 (수동 se)"]
   ];
 
+  /* 35일차 누적 복습: 문맥·시제·화법·동사구 종합 표 */
+  var T35_TENSE = {
+    cols: [
+      { h: "문맥 · 시간 단서", s: "" },
+      { h: "고르는 시제 · 형태", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["«ahora · todos los días · siempre»", "현재 — 규칙 · 부츠 · 불규칙", "Hablo español todos los días."],
+      ["«ahora mismo · en este momento»", "현재진행형 — estar + -ndo", "Ahora mismo estoy preparando la cena."],
+      ["«hoy · ya · esta semana · todavía no»", "현재완료 — haber + 과거분사", "Hoy he visto a Luis en la oficina."],
+      ["«ayer · anoche · el año pasado · hace dos días»", "점과거 — 끝난 한 사건", "Ayer me quedé en casa todo el día."],
+      ["«antes · de niño · siempre · mientras»", "선과거 — 과거의 배경·습관", "Cuando era niño, jugaba al fútbol."],
+      ["«Cenaba cuando …» — 배경 속에 끼어든 사건", "선과거(배경) + 점과거(사건)", "Cenaba cuando sonó el teléfono."],
+      ["«mañana · la próxima semana»", "미래 — ir a + 원형 · 단순미래", "Mañana voy a llamarte."],
+      ["«si + 접속법 과거»의 주절", "조건형(-ría) — 현재 사실의 반대", "Si tuviera tiempo, iría contigo."],
+      ["«que» + 소망·감정 · 미래의 «cuando»", "접속법 현재", "Espero que estés bien. · Cuando llegues, avísame."],
+      ["«quería · pidió que …»", "접속법 과거 (-ra / -se)", "Quería que vinieras a la fiesta."]
+    ]
+  };
+
+  var T35_CAMBIO = {
+    cols: [
+      { h: "변화 동사 + 구조", s: "" },
+      { h: "뜻 · 언제 쓰나", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["^ponerse^ + 형용사", "감정·몸·색·건강의 ^일시적^ 변화 — «~해지다»", "Me pongo nervioso. · Se puso rojo. · Se puso enfermo."],
+      ["^hacerse^ + 명사·형용사", "^노력·시간^을 들인 신분·직업, 자연스러운 변화 — «~가 되다»", "Se hizo médica. · Se hizo tarde. · Se hicieron ricos."],
+      ["^volverse^ + 형용사·명사", "성격·태도의 ^갑작스럽고 극적인^ 변화 — «~로 변하다»", "Se volvió loco. · Se volvió egoísta. · Se volvió famoso."],
+      ["^quedarse^ + 형용사·분사", "사건·결과 뒤에 ^남은 상태^ — «~한 채로 남다»", "Se quedó sorprendido. · Me quedé dormido. · Se quedó sin trabajo."],
+      ["^llegar a ser^ + 명사", "^오랜 노력 끝에 이룬^ 지위·결과 — «결국 ~가 되다»", "Llegó a ser directora de la empresa."]
+    ]
+  };
+
+  var T35_SE = {
+    cols: [
+      { h: "동사", s: "" },
+      { h: "se 없으면", s: "" },
+      { h: "se 붙으면", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["^ir^ / ^irse^", "가다", "떠나다 · 가 버리다", "Voy a casa. / Me voy ya."],
+      ["^quedar^ / ^quedarse^", "남다 · 약속 잡다", "머무르다 · 남아 있다", "Quedan dos sillas. · Quedamos a las siete. / Me quedo en casa."],
+      ["^dormir^ / ^dormirse^", "자다", "잠들다", "Duermo ocho horas. / Me dormí en el sofá."],
+      ["^poner^ / ^ponerse^", "놓다 · 켜다", "입다 · ~해지다 · 시작하다", "Pongo la mesa. / Me pongo el abrigo."],
+      ["^acordar^ / ^acordarse de^", "합의하다", "기억하다", "Acordamos el precio. / Me acuerdo de ti."],
+      ["^olvidar^ / ^olvidarse de^", "잊다 (목적어 직접)", "깜빡하다", "Olvidé las llaves. / Me olvidé de llamarte."],
+      ["^llevar^ / ^llevarse^", "가져가다 · 입고 있다", "사이가 좋다/나쁘다 · 챙겨 가다", "Llevo gafas. / Me llevo bien con ella."],
+      ["^negar^ / ^negarse a^", "부인하다", "거절하다", "Negó los hechos. / Se negó a firmar."]
+    ]
+  };
+
+  var T35_ORDER = {
+    cols: [
+      { h: "자리", s: "" },
+      { h: "어순", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["변형 동사 앞 (기본)", "대명사 + 동사", "Me pongo el abrigo. · Se fue a Madrid."],
+      ["원형 뒤 · 앞 동사 앞", "원형 + 대명사 = 앞 동사 + 대명사 + 원형", "Voy a ponerme = Me voy a poner el abrigo."],
+      ["현재분사 뒤 · estar 앞", "-ndo + 대명사 = 대명사 + estar + -ndo", "Estoy duchándome = Me estoy duchando."],
+      ["긍정 명령 뒤", "동사 + 대명사 (원래 강세 유지)", "¡Ponte! · ¡Llévate el paraguas! · ¡Acuérdate!"],
+      ["부정 명령 사이", "no + 대명사 + 접속법 현재", "No te pongas nervioso. · No te vayas."]
+    ]
+  };
+
+  var T35_REPORT = {
+    cols: [
+      { h: "상황", s: "" },
+      { h: "직접화법 → 간접화법", s: "" },
+      { h: "핵심", s: "" }
+    ],
+    rows: [
+      ["현재 · 현재완료 전달 (dice · ha dicho)", "«Estoy ocupado» → Dice que está ocupado.", "전달 동사가 현재면 시제 그대로"],
+      ["현재 → 선과거", "«Vengo ahora» → Dijo que venía en ese momento.", "과거 전달은 한 칸 내리기"],
+      ["현재완료·점과거 → 과거완료", "«He terminado» · «Lo hice ayer» → Dijo que había terminado · que lo había hecho el día anterior.", "había + 과거분사"],
+      ["미래 → 조건형", "«Te llamaré» → Dijo que me llamaría. · «Voy a salir» → Dijo que iba a salir.", "«ir a»는 «iba a»로"],
+      ["예/아니오 질문 → si", "«¿Vienes a la cena?» → Me preguntó si venía a la cena.", "«que» ✗ · «si» + 평서문 어순"],
+      ["의문사 질문", "«¿Dónde vives?» → Me preguntó dónde vivía.", "의문사 + 평서문 어순"],
+      ["부탁·명령 → que + 접속법 과거", "«¡Ven!» · «No llegues tarde» → Me pidió que viniera · que no llegara tarde.", "긍정·부정 모두 «-ra/-se»"],
+      ["충고·제안", "«Descansa un poco» → Me aconsejó que descansara un poco.", "aconsejar · sugerir que + 접속법 과거"]
+    ]
+  };
+
+  var T35_TIME = {
+    cols: [
+      { h: "직접화법", s: "" },
+      { h: "간접화법", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["hoy", "ese día", "«Hoy estoy ocupado» → Dijo que estaba ocupado ese día."],
+      ["ayer", "el día anterior", "«Lo hice ayer» → Dijo que lo había hecho el día anterior."],
+      ["mañana", "al día siguiente", "«Te llamaré mañana» → Dijo que me llamaría al día siguiente."],
+      ["ahora", "en ese momento", "«Estoy trabajando ahora» → Dijo que estaba trabajando en ese momento."],
+      ["aquí · este · esto", "allí/ahí · ese/aquel · eso", "«Te espero aquí» → Dijo que me esperaba allí."]
+    ]
+  };
+
+  var T35_SI = {
+    cols: [
+      { h: "si절", s: "" },
+      { h: "주절 · 뜻", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["si + 현재", "현재 · 미래 · 명령 — 실현 가능한 조건 «~면»", "Si tengo tiempo, te llamo."],
+      ["si + 선과거", "선과거 — 과거에 늘 하던 조건 «~했으면»", "Si tenía tiempo, iba al parque."],
+      ["si + 접속법 과거 (-ra/-se)", "조건형(-ría) — 현재 사실의 반대 «~라면»", "Si tuviera tiempo, iría contigo."],
+      ["si + 접속법 과거완료 (hubiera + 분사)", "habría + 과거분사 — 과거 후회 «~했더라면»", "Si hubieras avisado, habría esperado."]
+    ]
+  };
+
+  var T35_CUANDO = {
+    cols: [
+      { h: "cuando절", s: "" },
+      { h: "언제 · 뜻", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["cuando + 현재", "지금 · 습관 «~할 때»", "Cuando llego a casa, me ducho."],
+      ["cuando + 접속법 현재", "아직 안 온 미래 «~하면»", "Cuando llegues, avísame."],
+      ["cuando + 선과거 / 점과거", "과거의 배경 · 한 사건 «~했을 때»", "Cuando era niño, vivía en Busan. · Cuando llegó, no estaba."]
+    ]
+  };
+
+  var T35_PERI = {
+    cols: [
+      { h: "동사구", s: "" },
+      { h: "전치사 · 형태", s: "" },
+      { h: "뜻", s: "" }
+    ],
+    rows: [
+      ["^empezar^ · ^ponerse^ · ^volver^ a + 원형", "a + 원형", "시작하다 · ~하기 시작하다 · 다시 ~하다"],
+      ["^dejar^ de + 원형", "de + 원형", "그만두다 (~하지 않게 되다)"],
+      ["^acabar^ de + 원형", "de + 원형", "방금 ~했다"],
+      ["^llegar^ a + 원형", "a + 원형", "결국 ~하게 되다 · ~하기까지 하다"],
+      ["^llevar^ + 기간 + -ndo", "기간 + -ndo", "…째 ~하고 있다"],
+      ["^seguir^ + -ndo / ^seguir^ sin + 원형", "-ndo / sin + 원형", "계속 ~하다 · 계속 ~하지 않다"],
+      ["^acabar^ + -ndo", "-ndo", "결국 ~하게 되다"],
+      ["^soler^ + 원형", "원형", "~하곤 하다"]
+    ]
+  };
+
+  var T35_SEVOZ = {
+    cols: [
+      { h: "구조", s: "" },
+      { h: "이름 · 판별 신호", s: "" },
+      { h: "예", s: "" }
+    ],
+    rows: [
+      ["^se^ + 동사 + 사물 명사", "수동 se — 명사의 수에 맞춰 ^동사 수 일치^", "Se venden pisos. / Se vende un piso."],
+      ["^se^ + 동사 3인칭 단수", "비인칭 se — 주어 없이 «사람들이» · 언제나 단수", "Aquí se habla inglés. · Se dice que…"],
+      ["^ser^ + 과거분사 (+ por)", "동작 수동 — 누가 했는지 «por» + 행위자", "Fue escrito por el equipo."],
+      ["^estar^ + 과거분사", "결과 상태 — «ya · todavía» · 지금의 모습", "Las luces están apagadas."],
+      ["분사 성·수 일치", "ser · estar 공통 — 주어에 맞춰 분사 어미", "Las puertas están abiertas. · La carta fue enviada."]
+    ]
+  };
+
+  var T35_TRAP = {
+    cols: [
+      { h: "틀린 말", s: "" },
+      { h: "바른 말", s: "" },
+      { h: "왜", s: "" }
+    ],
+    rows: [
+      ["Hoy vi a Luis.", "^Hoy he visto a Luis.^", "hoy와 이어진 일 → 현재완료 — «vi»는 끝난 사건"],
+      ["Se puso médico.", "^Se hizo médico.^", "직업·신분 변화는 hacerse — 노력·시간"],
+      ["Me acuerdo su nombre.", "^Me acuerdo de su nombre.^", "acordarse de + 명사 · recordar + 명사"],
+      ["Cuando llegas, avísame. (미래)", "^Cuando llegues, avísame.^", "아직 안 온 미래의 cuando 뒤는 접속법 현재"],
+      ["Dijo que viene mañana.", "^Dijo que venía al día siguiente.^", "과거 전달 → 시제 한 칸 + 시간 표현"],
+      ["Se vende pisos.", "^Se venden pisos.^", "수동 se는 사물 명사의 수에 일치"]
+    ]
+  };
+
+  var T35_IRR = {
+    cols: [
+      { h: "동사", s: "" },
+      { h: "현재", s: "yo" },
+      { h: "점과거", s: "yo" },
+      { h: "선과거", s: "yo" },
+      { h: "미래", s: "yo" },
+      { h: "접속법", s: "현재 yo" },
+      { h: "접속법", s: "과거 yo" }
+    ],
+    rows: [
+      ["hacer", "hago", "hice", "hacía", "haré", "haga", "hiciera"],
+      ["tener", "tengo", "tuve", "tenía", "tendré", "tenga", "tuviera"],
+      ["poder", "puedo", "pude", "podía", "podré", "pueda", "pudiera"],
+      ["decir", "digo", "dije", "decía", "diré", "diga", "dijera"],
+      ["ir", "voy", "fui", "iba", "iré", "vaya", "fuera"],
+      ["ponerse", "me pongo", "me puse", "me ponía", "me pondré", "me ponga", "me pusiera"]
+    ]
+  };
+
+  var VOCAB35 = [
+    ["madrugar", "동사 [마드루가르] · 새벽에 일어나다 — Mañana tengo que madrugar."],
+    ["darse cuenta de", "표현 [다르세 쿠엔타 데] · 깨닫다 — Me di cuenta de mi error."],
+    ["llevarse bien con", "표현 [예바르세 비엔 콘] · ~와 잘 지내다 — Me llevo bien con mis vecinos."],
+    ["negarse a", "동사구 [네가르세 아] · ~하기를 거절하다 — Se negó a firmar el contrato."],
+    ["acordarse de", "동사구 [아코르다르세 데] · 기억하다 — ¿Te acuerdas de mi nombre?"],
+    ["olvidarse de", "동사구 [올비다르세 데] · 깜빡하다 — Me olvidé de llamarte."],
+    ["ponerse nervioso", "표현 [포네르세 네르비오소] · 긴장하다 — Me pongo nervioso antes del examen."],
+    ["hacerse tarde", "표현 [아세르세 타르데] · 늦어지다 — Se hizo tarde y volvimos a casa."],
+    ["volverse loco", "표현 [볼베르세 로코] · 미쳐 버리다 — Con tanto trabajo se volvió loco."],
+    ["quedarse en blanco", "표현 [케다르세 엔 블랑코] · 머리가 하얘지다 — Me quedé en blanco en la entrevista."],
+    ["llegar a ser", "동사구 [예가르 아 세르] · 결국 ~가 되다 — Llegó a ser directora."],
+    ["dejar de fumar", "동사구 [데하르 데 푸마르] · 담배를 끊다 — Dejé de fumar hace un año."],
+    ["llevar dos años trabajando", "동사구 [예바르 도스 아뇨스 트라바한도] · 2년째 일하고 있다 — Llevo dos años trabajando aquí."],
+    ["volver a intentarlo", "동사구 [볼베르 아 인텐타를로] · 다시 시도하다 — Voy a volver a intentarlo."],
+    ["acabar de llegar", "동사구 [아카바르 데 예가르] · 방금 도착하다 — Acabo de llegar a casa."],
+    ["se venden pisos", "표현 [세 벤덴 피소스] · 아파트를 팝니다(수동 se) — En este edificio se venden pisos."],
+    ["se dice que", "표현 [세 디세 케] · ~라고들 한다(비인칭 se) — Se dice que va a llover."],
+    ["estar acostumbrado a", "표현 [에스타르 아코스툼브라도 아] · ~에 익숙하다 — Estoy acostumbrado a madrugar."],
+    ["por si acaso", "표현 [포르 시 아카소] · 혹시 모르니 — Llévate el paraguas por si acaso."],
+    ["al día siguiente", "표현 [알 디아 시기엔테] · 다음 날 — Dijo que llamaría al día siguiente."]
+  ];
+
   function sixTableHTML(cols, rows) {
     return flatTableHTML(cols, rows).replace(
       'class="conj tight flat"',
@@ -9183,6 +9513,44 @@
       h += aheadHTML("7", "실전 어휘·표현 20개 — 오늘의 종합 클리닉", "오늘 클리닉의 예문을 문장째로 모았어요. 시제 단서, 변화·재귀동사, 간접화법, 조건·시간 표현, 동사구·수동 se를 갈라서 소리 내어 두 번씩 읽어 보세요.",
         vocabHTML(VOCAB34) +
         '<div class=\"tip\"><b>시제 단서</b> · hoy → 현재완료 · ayer → 점과거 · de niño → 선과거 · cuando + 미래 → 접속법 현재.<br><b>변화·재귀</b> · se volvió famoso · se hizo médico · me quedé dormido · me negué a firmar.<br><b>간접화법</b> · me preguntó si venía · me pidió que viniera · dijo que me llamaría.<br><b>조건·시간</b> · si tuviera tiempo, iría · cuando llegues, avísame.<br><b>동사구·se</b> · dejé de fumar · llevo dos años trabajando · se vende pan fresco(수동 se).<br><b>다음 진도</b> · 월요일 12월 21일 35일차는 1~34일차 누적 복습이에요. 새 문법은 화요일 12월 22일 36일차에 나가요.</div>');
+
+    } else if (state.day === "d35") {
+      h += aheadHTML("1", "문맥·시간 단서별 시제 결정표 — 8가지 시제 한눈에", "문장 앞의 단서 하나가 시제를 정해요. «ahora»면 현재, «ahora mismo»면 현재진행형, «hoy · ya»면 현재완료, «ayer»면 점과거, «antes · de niño»면 선과거, «mañana»면 미래예요. «si» 뒤의 접속법 과거는 주절의 조건형(-ría)과 짝을 이루고, 주절이 현재면 접속법 현재, 과거면 접속법 과거로 내려가요. 표를 소리 내어 읽으며 단서와 형태를 짝지어 보세요.",
+        flatTableHTML(T35_TENSE.cols, T35_TENSE.rows) +
+        '<div class=\"tip\"><b>단서 먼저</b> · «hoy · ya» → 현재완료 · «ayer» → 점과거 · «antes · de niño» → 선과거 · «mañana» → 미래 · «ahora mismo» → estar + -ndo.<br><b>배경과 사건</b> · «Cenaba cuando sonó» — 흐르는 배경은 선과거, 끼어든 사건은 점과거.<br><b>현재완료 vs 점과거</b> · «Hoy he visto a Luis» ↔ «Ayer vi a Luis» — 오늘과 이어진 일인가, 끝난 사건인가.<br><b>주절이 시계</b> · 앞 절이 현재면 접속법 현재, 과거면 접속법 과거 — «Quiero que vengas» ↔ «Quería que vinieras».<br><b>조건형(-ría) 두 얼굴</b> · 현재 사실의 반대 «Si tuviera tiempo, iría» · 과거에서 본 미래 «Dijo que me llamaría».<br><b>«-ra/-se» 둘 다</b> · tuviera · tuviese · viniera · viniese — 뜻은 같아요.</div>');
+
+      h += aheadHTML("2", "변화 동사 5총사 & se 유무 재귀동사 8쌍 + 재귀대명사 어순", "«~해지다 · ~가 되다»는 무엇이 변했는지와 얼마나 오래 걸렸는지로 다섯 동사를 가르고, se가 붙으면 뜻이 달라지는 여덟 쌍은 왼쪽(se 없음)과 오른쪽(se 있음)을 나란히 소리 내어 읽어 보세요. 재귀대명사는 동사 앞이 기본이고, 원형·현재분사·긍정 명령 뒤에는 붙여 쓰며, 부정 명령에서는 «no»와 동사 사이에 와요.",
+        flatTableHTML(T35_CAMBIO.cols, T35_CAMBIO.rows) +
+        flatTableHTML(T35_SE.cols, T35_SE.rows) +
+        flatTableHTML(T35_ORDER.cols, T35_ORDER.rows) +
+        '<div class=\"tip\"><b>변화 동사 한 줄</b> · ponerse(일시적 감정·몸·색) · hacerse(노력·신분) · volverse(성격·극적) · quedarse(사건 뒤 남은 상태) · llegar a ser(오랜 노력 끝 지위).<br><b>가장 많이 틀리는 짝</b> · «Se puso médico» ✗ → «Se hizo médico» ✓ · «Se puso famoso» ✗ → «Se volvió famoso» ✓ · «Se hizo rojo» ✗ → «Se puso rojo» ✓ · «Llegó a director» ✗ → «Llegó a ser director» ✓<br><b>대명사 어순</b> · 동사 앞(me pongo) · 원형 뒤(ponerme) · 현재분사 뒤(duchándome) · 긍정 명령 뒤(ponte · llévate · acuérdate) · 부정 명령 사이(no te vayas).<br><b>de · a를 붙이는 동사</b> · acordarse de · olvidarse de · negarse a · llevarse bien/mal con.<br><b>악센트</b> · ¡Llévate! · ¡Acuérdate! · ¡Vuélvete! — 대명사가 붙어도 원래 강세를 지켜요. ¡Ponte!는 강세가 pon에 있어 악센트가 없어요.</div>');
+
+      h += aheadHTML("3", "간접화법 핵심 — 시제 이동 · 질문 어순 · 부탁 · 시간·장소 변환", "남의 말을 옮길 때는 전달 동사가 시계예요. 현재·현재완료(dice · ha dicho)면 인용문 안 시제를 그대로 두고, 과거(dijo · preguntó · pidió)면 한 칸 내려요. 예/아니오 질문은 «si», 의문사 질문은 의문사 + 평서문 어순, 부탁·명령은 «que + 접속법 과거»로 옮기고, 시간·장소·지시어도 함께 바꿔요.",
+        flatTableHTML(T35_REPORT.cols, T35_REPORT.rows) +
+        flatTableHTML(T35_TIME.cols, T35_TIME.rows) +
+        '<div class=\"tip\"><b>전달 동사부터</b> · dice · ha dicho(현재) → 시제 그대로 · dijo · preguntó · pidió(과거) → 한 칸 내려가요.<br><b>한 칸 이동</b> · 현재 → 선과거 · 현재완료·점과거 → 과거완료(había + 과거분사) · 미래 → 조건형(-ría) · ir a → iba a · 명령 → 접속법 과거.<br><b>질문·부탁</b> · 예/아니오는 «si» + 평서문 · 의문사는 의문사 + 평서문 어순(«preguntó dónde vivía») · 부탁은 «pidió que + 접속법 과거»(viniera · viniese 둘 다).<br><b>시간·장소</b> · hoy → ese día · ayer → el día anterior · mañana → al día siguiente · ahora → en ese momento · aquí → allí/ahí · este → ese/aquel.<br><b>의문사 악센트</b> · qué · dónde · cuándo · cómo · quién · cuánto · por qué — 간접화법에서도 악센트를 꼭 찍어요.<br><b>이미 과거층은 그대로</b> · «Era tarde» → Dijo que era tarde — 선과거·과거완료·조건형은 더 내려가지 않아요.</div>');
+
+      h += aheadHTML("4", "si 조건문 4유형 & cuando 3갈래 비교표", "«si»는 조건이라 일어날지 열려 있고, «cuando»는 시간이라 일어날 일을 전제해요. 그래서 «si» 뒤에는 현재·선과거·접속법 과거(완료)만 오고 접속법 현재·미래·조건형은 오지 못해요. «cuando»는 지금·습관이면 직설법, 아직 안 온 미래면 접속법 현재, 과거 배경이면 선과거예요. 두 표를 나란히 놓고 짝을 확인해 보세요.",
+        flatTableHTML(T35_SI.cols, T35_SI.rows) +
+        flatTableHTML(T35_CUANDO.cols, T35_CUANDO.rows) +
+        '<div class=\"tip\"><b>si 금지 3종</b> · «si tenga» ✗ · «si lloverá» ✗ · «si tendría» ✗ — si 뒤에는 현재·선과거·접속법 과거(완료)만.<br><b>si 허용 4유형</b> · 현재 → 현재·미래·명령 · 선과거 → 선과거 · 접속법 과거 → 조건형(-ría) · 접속법 과거완료 → habría + 과거분사.<br><b>si 짝꿍 예문</b> · «Si tengo tiempo, te llamo» · «Si tenía tiempo, iba al parque» · «Si tuviera tiempo, iría» · «Si hubieras avisado, habría esperado».<br><b>cuando 세 갈래</b> · «Cuando llego a casa, me ducho»(습관) · «Cuando llegues, avísame»(미래) · «Cuando era niño, vivía en Busan»(과거 배경).<br><b>과거의 한 사건</b> · «Cuando llegó, no estaba en casa» — 점과거.<br><b>«-ra/-se» 둘 다</b> · tuviera · tuviese · hubieras · hubieses — 같은 뜻이에요.</div>');
+
+      h += aheadHTML("5", "B1 핵심 동사구 & 수동·비인칭 se · ser/estar + 과거분사 구분표", "동사구는 전치사와 뒤 형태가 뜻을 정해요 — 시작·다시·이르기는 «a + 원형», 그만두기·방금은 «de + 원형», 부정은 «sin + 원형», 기간·계속은 «-ndo»예요. «se»는 뒤에 사물 명사가 있으면 수동 se(수 일치), 없으면 비인칭 se(3인칭 단수), «ser + 과거분사 (+ por)»는 동작, «estar + 과거분사»는 결과 상태예요.",
+        flatTableHTML(T35_PERI.cols, T35_PERI.rows) +
+        flatTableHTML(T35_SEVOZ.cols, T35_SEVOZ.rows) +
+        '<div class=\"tip\"><b>전치사 지도</b> · 시작·다시·이르기는 a(empezar · ponerse · volver · llegar) · 그만두기·방금은 de(dejar · acabar) · 부정은 sin · 습관·의무(soler · poder · tener que)는 전치사 없이 원형.<br><b>형태 두 갈래</b> · llevar · seguir · continuar · acabar · terminar 뒤에는 -ndo, empezar · ponerse · volver · dejar · acabar de · llegar a 뒤에는 원형.<br><b>가장 위험한 짝</b> · «Acabo de enviar»(방금 보냈다) ↔ «Acabó enviando»(결국 보냈다) · «Llevo dos años trabajando» ↔ «Llevo dos años sin trabajar».<br><b>se 세 질문</b> · ① «se» 뒤에 사물 명사가 있나 → 수동 se(수 일치) ② «por»가 있나 → ser 수동 ③ «ya · todavía»가 있나 → estar(결과 상태).<br><b>비인칭 se</b> · 주어 없이 3인칭 단수 고정 — «Aquí se habla inglés» · «Se dice que va a llover».<br><b>분사 일치</b> · «Las puertas están abiertas» · «La carta fue enviada» — 주어의 성·수에 맞춰요.</div>');
+
+      h += aheadHTML("6", "자주 틀리는 말 → 바른 말 클리닉", "지난 34일 동안 가장 많이 걸린 여섯 문장이에요. <b>왼쪽 칸이 틀린 말</b>이고 오른쪽 칸이 바른 말이니, 먼저 왼쪽만 읽고 어디가 틀렸는지 찾은 뒤 오른쪽을 보세요.",
+        flatTableHTML(T35_TRAP.cols, T35_TRAP.rows) +
+        '<div class=\"tip\"><b>여섯 함정 한 줄</b> · 현재완료 단서 · 변화 동사 선택 · acordarse de 누락 · cuando 미래 직설법 · 간접화법 시제·시간 · 수동 se 수 일치.<br><b>고치는 순서</b> · ① 앞 단서로 시제 고르기 ② 주어에 맞춰 동사·대명사 ③ 전치사(de · a)와 수 일치 확인.<br><b>간접화법 3단</b> · 전달 동사가 과거인가 → 시제를 한 칸 내렸나 → 시간·지시어를 바꿨나.<br><b>si · cuando</b> · si 뒤에 «-ría» ✗ · 미래 cuando 뒤에 직설법 ✗.<br><b>se · estar</b> · «Se venden pisos»(수동 se) · «Las luces están apagadas»(결과 상태).<br><b>내일 예고</b> · 화요일 12월 22일 36일차는 새 진도예요.</div>');
+
+      h += aheadHTML("7", "핵심 불규칙 6동사 × 6시제 통합 복습표", "B1 내내 가장 자주 만나는 불규칙 여섯 동사를 여섯 시제로 한 번에 놓았어요. «현재 → 점과거 → 선과거»와 «미래 → 접속법 현재 → 접속법 과거»를 위아래로 소리 내어 읽어 보세요. «yo» 기준이에요.",
+        sixTableHTML(T35_IRR.cols, T35_IRR.rows).replace('class=\"conj tight flat six\"', 'class=\"conj tight flat six d35\"') +
+        '<div class=\"tip\"><b>hacer</b> · hago · hice · hacía · haré · haga · hiciera — 3인칭 점과거 «hizo»(«hició» ✗).<br><b>tener</b> · tengo · tuve · tenía · tendré · tenga · tuviera — «tener que + 원형» = ~해야 한다.<br><b>poder</b> · puedo · pude · podía · podré · pueda · pudiera — o→ue 부츠 · 점과거 «pude»는 규칙 어미.<br><b>decir</b> · digo · dije · decía · diré · diga · dijera — 과거분사 «dicho» · 간접화법의 주인공.<br><b>ir</b> · voy · fui · iba · iré · vaya · fuera — «ir»와 «ser»의 점과거·접속법 과거가 같아요.<br><b>ponerse</b> · me pongo · me puse · me ponía · me pondré · me ponga · me pusiera — «poner»의 미래 어간 pondr- + se · 긍정 명령 «ponte»(«pónte» ✗).</div>');
+
+      h += aheadHTML("8", "실전 어휘·표현 20개 — 말하기·쓰기 실전 연습", "오늘 말하기·쓰기 연습에 바로 써먹을 표현 20개예요. 품사와 발음 힌트를 곁들였으니, 스페인어 표현 → 뜻 → 짧은 예문 순으로 소리 내어 두 번씩 읽어 보세요.",
+        vocabHTML(VOCAB35) +
+        '<div class=\"tip\"><b>재귀·변화</b> · darse cuenta de · llevarse bien con · negarse a · ponerse nervioso · volverse loco · quedarse en blanco.<br><b>동사구</b> · dejar de fumar · llevar dos años trabajando · volver a intentarlo · acabar de llegar.<br><b>se 표현</b> · se venden pisos(수동 se, 수 일치) · se dice que…(비인칭 se, 3인칭 단수).<br><b>시간·대비</b> · al día siguiente · por si acaso.<br><b>다음 진도</b> · 화요일 12월 22일 36일차는 새 진도예요. 오늘은 1~34일차를 한 번에 총점검했어요.</div>');
 
     }
 
