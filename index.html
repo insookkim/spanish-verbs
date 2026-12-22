@@ -109,6 +109,22 @@
   table.conj.six.d35 td{font-size:11px;padding:7px 1px;letter-spacing:-.02em}
   table.conj.six.d35 td:first-child{font-size:10.5px}
 
+  /* 36일차: 이중 목적대명사 어순 표 (예문 칸 넓게 · 4칸 글자 조정) */
+  table.conj.flat.d36ord td{font-size:12.5px}
+  table.conj.flat.d36ord thead th{font-size:12.5px}
+  table.conj.flat.d36ord thead th:nth-child(1){width:64px}
+  table.conj.flat.d36ord thead th:nth-child(2){width:72px}
+  table.conj.flat.d36ord thead th:nth-child(3){width:108px}
+
+  /* 36일차: gustar류 6동사 × 6시제 표 (3동사씩 2장 — 단·복수 2줄) */
+  table.conj.flat.d36irr td{font-size:12.5px;line-height:1.4;padding:7px 3px}
+  table.conj.flat.d36irr thead th{font-size:13px}
+
+  /* 36일차: 시제별 gustar류 변화 표 (예문 칸 넓게) */
+  table.conj.flat.d36tense thead th:nth-child(1){width:64px}
+  table.conj.flat.d36tense thead th:nth-child(2){width:72px}
+  table.conj.flat.d36tense thead th:nth-child(3){width:110px}
+
   /* 33일차: 재귀·복합 동사 6시제 표 (긴 활용형에 맞춰 여백·글자 조정) */
   table.conj.six.d33 td{font-size:11px;padding:7px 1px;letter-spacing:-.02em}
   table.conj.six.d33 td:first-child{font-size:10.5px}
@@ -3786,13 +3802,117 @@
             expl: "se venden pisos — 복수 명사에 수 일치 · llevo dos años trabajando — llevar + 기간 + -ndo"
           }
         ]
+      },
+      d36: {
+        label: "36일차",
+        date: "2026-12-22",
+        title: "gustar류 동사 & 이중 목적대명사 (se lo)",
+        summary: "화요일 새 진도예요. 나에게 어떻게 다가오는지 말하는 gustar류 동사 9종(gustar · encantar · interesar · importar · molestar · parecer · faltar · quedar · doler)과, 누구에게 무엇을 주는지 한 번에 묶어 말하는 이중 목적대명사(se lo / se la) 어순·변환 규칙을 익혀요. 구조 공식과 a + 인칭 강조 표, 시제별 변화(현재 · 점과거 · 선과거 · 단순미래 · 조건형 · 접속법 현재), le/les → se 변환과 어순·강세 이동(동사원형 · 현재분사 · 긍정·부정 명령 · 현재완료), 자주 틀리는 말 클리닉, 핵심 6동사 × 6시제 표를 차례로 본 뒤 실전 어휘 20개로 마무리하고, 플래시카드 24장과 혼합 퀴즈 10문제(20빈칸)로 확인해요.",
+        cards: [
+          { v: "Me ___ el café. (gustar)", m: "커피를 좋아해요", s: "gusta ①", a: "Me ^gusta^ el café.", ex: "Me gusta el café.", ko: "커피를 좋아해요.", n: "«el café» 단수 주어 → gusta" },
+          { v: "Me ___ las películas. (gustar)", m: "영화를 좋아해요", s: "gustan ②", a: "Me ^gustan^ las películas.", ex: "Me gustan las películas.", ko: "영화를 좋아해요.", n: "«las películas» 복수 주어 → gustan" },
+          { v: "Me ___ viajar en tren. (gustar)", m: "기차 여행을 좋아해요", s: "원형 주어 ③", a: "Me ^gusta^ viajar en tren.", ex: "Me gusta viajar en tren.", ko: "기차 여행을 좋아해요.", n: "동사원형 주어는 언제나 3인칭 단수 gusta" },
+          { v: "Me ___ la música. (encantar)", m: "음악을 무척 좋아해요", s: "encanta ④", a: "Me ^encanta^ la música.", ex: "Me encanta la música.", ko: "음악을 무척 좋아해요.", n: "encantar도 gustar와 똑같은 구조" },
+          { v: "Me ___ las flores. (encantar)", m: "꽃을 무척 좋아해요", s: "encantan ⑤", a: "Me ^encantan^ las flores.", ex: "Me encantan las flores.", ko: "꽃을 무척 좋아해요.", n: "«las flores» 복수 주어 → encantan" },
+          { v: "Nos ___ dos sillas. (faltar)", m: "의자 두 개가 부족해요", s: "faltan ⑥", a: "Nos ^faltan^ dos sillas.", ex: "Nos faltan dos sillas.", ko: "우리에게 의자 두 개가 부족해요.", n: "«dos sillas» 복수 주어 → faltan" },
+          { v: "¿Te ___ la historia de España? (interesar)", m: "스페인 역사에 관심 있어요?", s: "interesa ⑦", a: "¿Te ^interesa^ la historia de España?", ex: "¿Te interesa la historia de España?", ko: "스페인 역사에 관심 있어요?", n: "«la historia» 단수 주어 → interesa" },
+          { v: "Me ___ el ruido de la calle. (molestar)", m: "길거리 소음이 짜증 나요", s: "molesta ⑧", a: "Me ^molesta^ el ruido de la calle.", ex: "Me molesta el ruido de la calle.", ko: "길거리 소음이 짜증 나요.", n: "«el ruido» 단수 주어 → molesta" },
+          { v: "Me ___ bien el plan. (parecer)", m: "그 계획이 좋은 것 같아요", s: "parece ⑨", a: "Me ^parece^ bien el plan.", ex: "Me parece bien el plan.", ko: "그 계획이 좋은 것 같아요.", n: "«el plan» 단수 주어 → parece" },
+          { v: "Me ___ la cabeza. (doler)", m: "머리가 아파요", s: "duele ⑩", a: "Me ^duele^ la cabeza.", ex: "Me duele la cabeza.", ko: "머리가 아파요.", n: "o→ue 부츠 — duele · duelen" },
+          { v: "Me ___ bien esta camisa. (quedar)", m: "이 셔츠가 잘 맞아요", s: "queda ⑪", a: "Me ^queda^ bien esta camisa.", ex: "Me queda bien esta camisa.", ko: "이 셔츠가 잘 맞아요.", n: "복수면 «Me quedan bien los zapatos»" },
+          { v: "Ayer me ___ mucho la cena. (gustar)", m: "어제 저녁이 아주 좋았어요", s: "점과거 ⑫", a: "Ayer me ^gustó^ mucho la cena.", ex: "Ayer me gustó mucho la cena.", ko: "어제 저녁이 아주 좋았어요.", n: "점과거 3인칭 단수 gustó · 복수면 gustaron" },
+          { v: "De niño me ___ los dulces. (gustar)", m: "어릴 때 단 것을 좋아하곤 했어요", s: "선과거 ⑬", a: "De niño me ^gustaban^ los dulces.", ex: "De niño me gustaban los dulces.", ko: "어릴 때 단 것을 좋아하곤 했어요.", n: "«los dulces» 복수 → gustaban · 단수면 gustaba" },
+          { v: "¿Te ___ viajar a Japón? (gustar, 미래)", m: "일본 여행이 좋을 것 같아요?", s: "단순미래 ⑭", a: "¿Te ^gustará^ viajar a Japón?", ex: "¿Te gustará viajar a Japón?", ko: "일본 여행이 좋을 것 같아요?", n: "«te»가 앞에 있어도 동사는 3인칭 «gustará»" },
+          { v: "Me ___ un café con leche. (gustar, 조건형)", m: "카페라떼 한 잔 주세요", s: "조건형 ⑮", a: "Me ^gustaría^ un café con leche.", ex: "Me gustaría un café con leche.", ko: "카페라떼 한 잔 주세요.", n: "«Me gustaría…»는 공손한 부탁 표현" },
+          { v: "Espero que te ___ la comida. (gustar)", m: "음식이 마음에 들길 바라요", s: "접속법 현재 ⑯", a: "Espero que te ^guste^ la comida.", ex: "Espero que te guste la comida.", ko: "음식이 마음에 들길 바라요.", n: "espero que + 접속법 현재 guste · 복수면 gusten" },
+          { v: "A mí ___ gusta el té. (빠진 말)", m: "나는 차를 좋아해요", s: "a mí me ⑰", a: "A mí ^me^ gusta el té.", ex: "A mí me gusta el té, pero a él le gusta el café.", ko: "나는 차를 좋아해요, 그런데 그는 커피를 좋아해요.", n: "«A mí gusta» ✗ — «a mí»는 강조, «me»는 필수" },
+          { v: "— No me gusta el café solo. — A mí ___.", m: "나도 안 좋아해", s: "강조 표현 ⑱", a: "— A mí ^tampoco^ me gusta.", ex: "— No me gusta el café solo. — A mí tampoco me gusta.", ko: "— 나는 블랙커피를 안 좋아해. — 나도 안 좋아해.", n: "긍정 동의 «A mí también» ↔ 부정 동의 «A mí tampoco»" },
+          { v: "El libro: ___ ___ di ayer. (dar, yo — a él)", m: "그 책을 어제 그에게 줬어요", s: "se lo ⑲", a: "Se lo ^di^ ayer.", ex: "El libro se lo di ayer.", ko: "그 책은 어제 그에게 줬어요.", n: "«le lo» ✗ → «se lo» ✓ — 간접 le가 se로" },
+          { v: "¿La carta? Ya ___ ___ mandé ayer.", m: "그 편지? 어제 이미 보내 줬어요", s: "se la ⑳", a: "Ya ^se la^ mandé ayer.", ex: "¿La carta? Ya se la mandé ayer.", ko: "그 편지? 어제 이미 그에게 보내 줬어요.", n: "«la carta» 여성 단수 → se la · «el libro»면 se lo" },
+          { v: "Ya ___ ___ he contado todo. (a ella)", m: "이미 그녀에게 다 이야기했어요", s: "현재완료 어순 ㉑", a: "Ya ^se lo^ he contado todo.", ex: "Ya se lo he contado todo a ella.", ko: "이미 그녀에게 다 이야기했어요.", n: "대명사는 haber 앞 — «He se lo contado» ✗" },
+          { v: "¡___ el libro! (dar, tú — a mí)", m: "그 책 나에게 줘!", s: "긍정 명령 ㉒", a: "¡^Dámelo^!", ex: "¡Dámelo, por favor!", ko: "그 책 나에게 줘, 부탁해!", n: "긍정 명령은 동사 뒤에 붙여쓰기 · da + me + lo = dámelo" },
+          { v: "No me lo ___. (decir, tú — 부정 명령)", m: "그것을 나에게 말하지 마", s: "부정 명령 ㉓", a: "No me lo ^digas^.", ex: "No me lo digas, por favor.", ko: "그것을 나에게 말하지 마.", n: "부정 명령은 no + 대명사 + 접속법 현재 · decir → digas" },
+          { v: "Voy a ___ ahora mismo. (dar, a ti, lo)", m: "지금 바로 너에게 줄게", s: "원형에 붙여쓰기 ㉔", a: "Voy a ^dártelo^ ahora mismo.", ex: "Te lo voy a dar = Voy a dártelo ahora mismo.", ko: "지금 바로 너에게 줄게.", n: "원형 뒤에 붙이면 원래 강세 유지 — dar → dár-telo · «Te lo voy a dar»도 같아요" }
+        ],
+        quiz: [
+          {
+            text: "Me (gustar) {} el café, pero no me (gustar) {} las bebidas frías.",
+            answers: [["gusta"], ["gustan"]],
+            options: [["gusta", "gustan", "gusto", "gustar"], ["gustan", "gusta", "gusto", "gustaría"]],
+            hint: "«el café»는 단수 주어라 «gusta», «las bebidas frías»는 복수 주어라 «gustan»이에요. «gustar»는 사람이 아니라 뒤의 것이 주어예요.",
+            expl: "me gusta el café(단수 명사 주어) · me gustan las bebidas frías(복수 명사 주어)"
+          },
+          {
+            text: "Ayer me (gustar) {} mucho la cena y las tapas me (encantar) {}.",
+            answers: [["gustó"], ["encantaron"]],
+            options: [["gustó", "gusta", "gustaba", "gustaría"], ["encantaron", "encantó", "encantan", "encantaría"]],
+            hint: "«ayer»는 끝난 한 사건 → 점과거예요. «la cena»는 단수라 «gustó», «las tapas»는 복수라 «encantaron»이에요.",
+            expl: "gustó — 점과거 3인칭 단수(단수 주어 la cena) · encantaron — 복수 주어 las tapas에 맞춘 3인칭 복수"
+          },
+          {
+            text: "— ¿Qué os pongo? — Me (gustar) {} un té con leche y a mis amigos les (gustar) {} dos cafés.",
+            answers: [["gustaría"], ["gustarían"]],
+            options: [["gustaría", "gusta", "gustó", "guste"], ["gustarían", "gustaría", "gustan", "gusten"]],
+            hint: "«~하고 싶어요»라는 공손한 부탁에는 조건형 «gustaría» — «un té»는 단수, «dos cafés»는 복수라 «gustarían»이에요.",
+            expl: "me gustaría un té(단수 주어) · les gustarían dos cafés(복수 주어) — 조건형 3인칭 단·복수"
+          },
+          {
+            text: "Me (doler) {} los pies y nos (faltar) {} dos sillas para la cena.",
+            answers: [["duelen"], ["faltan"]],
+            options: [["duelen", "duele", "dolió", "dolerán"], ["faltan", "falta", "faltó", "faltarían"]],
+            hint: "«doler»는 o→ue 부츠 동사예요. «los pies»와 «dos sillas»는 복수 주어라 동사도 복수 — «duelen» · «faltan».",
+            expl: "duelen — doler(o→ue) 3인칭 복수 · faltan — faltar 3인칭 복수(«dos sillas»가 주어)"
+          },
+          {
+            text: "La idea me (parecer) {} interesante y los cambios me (parecer) {} bien.",
+            answers: [["parece"], ["parecen"]],
+            options: [["parece", "parecen", "pareció", "parezca"], ["parecen", "parece", "parecían", "parecería"]],
+            hint: "«la idea»는 단수, «los cambios»는 복수 — 주어의 수에 맞춰 «parece» · «parecen»이에요.",
+            expl: "me parece interesante(단수 주어 la idea) · me parecen bien(복수 주어 los cambios)"
+          },
+          {
+            text: "A mí (gustar) {} madrugar, pero a mi compañero le (molestar) {} mucho el ruido.",
+            answers: [["me gusta"], ["molesta"]],
+            options: [["me gusta", "gusto", "gusta", "me gusto"], ["molesta", "molestan", "molestó", "moleste"]],
+            hint: "«a mí»는 강조일 뿐 — 대명사 «me»를 꼭 넣어 «a mí me gusta»로 써요. «el ruido»는 단수 주어라 «molesta»예요.",
+            expl: "a mí me gusta madrugar — «a mí gusta» ✗ · le molesta el ruido — 단수 주어 → molesta"
+          },
+          {
+            text: "¿Ya le diste el libro a Marta? — Sí, {} {} di ayer.",
+            answers: [["se"], ["lo"]],
+            options: [["se", "me", "le", "te"], ["lo", "la", "los", "le"]],
+            hint: "«le» + «lo»는 소리가 어색해서 «se lo»로 바뀌어요. «el libro»는 남성 단수라 직접목적대명사는 «lo»예요.",
+            expl: "se lo di — 간접 «le» → «se» + 직접 «lo» · «le lo» ✗"
+          },
+          {
+            text: "¿Y la carta para el jefe? Ya {} {} mandé ayer.",
+            answers: [["se"], ["la"]],
+            options: [["se", "le", "me", "te"], ["la", "lo", "las", "los"]],
+            hint: "«la carta»는 여성 단수라 직접목적대명사가 «la» — «le»는 «se»로 바뀌어 «se la»예요.",
+            expl: "se la mandé — «le» → «se» + «la»(la carta, 여성 단수)"
+          },
+          {
+            text: "¡{} el libro! (dar, tú, a mí) · ¡{} la idea! (explicar, tú, a él)",
+            answers: [["dámelo"], ["explícaselo"]],
+            options: [["dámelo", "dame lo", "me lo da", "dalo"], ["explícaselo", "explícale lo", "se lo explica", "explicalo"]],
+            hint: "긍정 명령은 동사 뒤에 대명사를 붙여 써요 — da + me + lo = dámelo · explica + se + lo = explícaselo. 원래 강세 자리에 악센트를 찍어요.",
+            expl: "¡Dámelo! — da + me + lo · ¡Explícaselo! — explica + se + lo(«le» → «se») · 긍정 명령은 붙여쓰기"
+          },
+          {
+            text: "Tranquilo, voy a (explicar, a ti, lo) {} paso a paso. Ya (contar, yo, a ella, lo) {} todo.",
+            answers: [["explicártelo"], ["se lo he contado"]],
+            options: [["explicártelo", "explicar te lo", "te lo explicar", "explicártelo a ti"], ["se lo he contado", "le lo he contado", "he se lo contado", "se lo conté he"]],
+            hint: "원형 뒤에 붙여 쓰면 원래 강세를 지켜 «explicártelo»(explicar → explicár-). 현재완료에서는 대명사가 «haber» 앞 — «se lo he contado»예요.",
+            expl: "voy a explicártelo — 원형 뒤 붙여쓰기 + 악센트 이동 · ya se lo he contado — haber 앞 «se lo»(«le» → «se»)"
+          }
+        ]
       }
 
     },
     upcoming: [
-      { n: 36, t: "새 진도 — 다음 주제", ex: "화요일 12월 22일 · 새 진도" },
       { n: 37, t: "1~36일차 누적 복습", ex: "수요일 12월 23일 · 복습" },
-      { n: 38, t: "1~37일차 누적 복습", ex: "목요일 12월 24일 · 복습" }
+      { n: 38, t: "1~37일차 누적 복습", ex: "목요일 12월 24일 · 복습" },
+      { n: 39, t: "새 진도 — 다음 주제", ex: "금요일 12월 25일 · 새 진도" }
     ]
   };
 
@@ -8234,6 +8354,165 @@
     ["al día siguiente", "표현 [알 디아 시기엔테] · 다음 날 — Dijo que llamaría al día siguiente."]
   ];
 
+  /* 36일차 새 진도: gustar류 동사 & 이중 목적대명사 (se lo) */
+  var T36_GUSTAR = {
+    cols: [
+      { h: "동사 · 뜻", s: "" },
+      { h: "단수 명사 · 동사원형", s: "동사 3인칭 단수" },
+      { h: "복수 명사", s: "동사 3인칭 복수" }
+    ],
+    rows: [
+      ["^gustar^<br><small>좋아하다 · 마음에 들다</small>", "Me gusta el café.<br>Me gusta viajar.<br><small>«커피를 좋아해요 · 여행을 좋아해요»</small>", "Me gustan las películas.<br><small>«영화를 좋아해요»</small>"],
+      ["^encantar^<br><small>무척 좋아하다 · 반하다</small>", "Me encanta la música.<br>Le encanta bailar.<br><small>«음악을 무척 좋아해요 · 춤추는 걸 무척 좋아해요»</small>", "Me encantan las flores.<br><small>«꽃을 무척 좋아해요»</small>"],
+      ["^interesar^<br><small>관심이 있다 · 흥미롭다</small>", "Me interesa la historia.<br>Me interesa aprender.<br><small>«역사에 관심이 있어요 · 배우는 데 관심이 있어요»</small>", "Me interesan los idiomas.<br><small>«언어에 관심이 있어요»</small>"],
+      ["^importar^<br><small>중요하다 · 신경 쓰이다</small>", "No me importa el dinero.<br>Me importa ayudar.<br><small>«돈은 중요하지 않아요 · 돕는 게 중요해요»</small>", "No me importan las críticas.<br><small>«남의 비판은 신경 쓰이지 않아요»</small>"],
+      ["^molestar^<br><small>귀찮다 · 짜증 나다</small>", "Me molesta el ruido.<br>Me molesta esperar.<br><small>«소음이 짜증 나요 · 기다리는 게 싫어요»</small>", "Me molestan las mentiras.<br><small>«거짓말이 짜증 나요»</small>"],
+      ["^parecer^<br><small>~처럼 느껴지다 · ~인 것 같다</small>", "Me parece bien el plan.<br>Me parece raro mentir.<br><small>«계획이 좋은 것 같아요 · 거짓말은 이상한 것 같아요»</small>", "Me parecen caros los zapatos.<br><small>«신발이 비싼 것 같아요»</small>"],
+      ["^faltar^<br><small>부족하다 · 남아 있다</small>", "Me falta dinero.<br>Nos falta tiempo.<br><small>«돈이 부족해요 · 우리에게 시간이 부족해요»</small>", "Me faltan dos sillas.<br><small>«의자 두 개가 부족해요»</small>"],
+      ["^quedar^<br><small>남다 · 잘 맞다</small>", "Me queda bien la chaqueta.<br>Nos queda poco tiempo.<br><small>«재킷이 잘 맞아요 · 우리에게 시간이 조금 남았어요»</small>", "Me quedan bien los zapatos.<br><small>«신발이 잘 맞아요»</small>"],
+      ["^doler^<br><small>아프다 (o→ue)</small>", "Me duele la cabeza.<br>Me duele el pie.<br><small>«머리가 아파요 · 발이 아파요»</small>", "Me duelen los pies.<br><small>«발이 아파요»</small>"]
+    ]
+  };
+
+  var T36_A = {
+    cols: [
+      { h: "강조형 + 대명사", s: "인칭" },
+      { h: "예", s: "" },
+      { h: "뜻", s: "" }
+    ],
+    rows: [
+      ["^a mí^ me", "A mí me gusta el té.", "나는 차를 좋아해요"],
+      ["^a ti^ te", "A ti te encanta la música.", "너는 음악을 무척 좋아해요"],
+      ["^a él^ · ^a ella^ · ^a usted^ le", "A ella le duele la cabeza.", "그녀는 머리가 아파요"],
+      ["^a nosotros/as^ nos", "A nosotros nos interesa la historia.", "우리는 역사에 관심이 있어요"],
+      ["^a vosotros/as^ os", "A vosotros os molesta el ruido.", "너희는 소음이 짜증 나요"],
+      ["^a ellos^ · ^a ellas^ · ^a ustedes^ les", "A ellos les faltan dos sillas.", "그들에게 의자가 두 개 부족해요"]
+    ]
+  };
+
+  var T36_TENSE = {
+    cols: [
+      { h: "시제", s: "" },
+      { h: "gustar 형태", s: "3인칭 단수 · 복수" },
+      { h: "대표 예문", s: "" },
+      { h: "뜻", s: "" }
+    ],
+    rows: [
+      ["현재", "gusta · gustan", "Me gusta el café. · Me gustan las películas.", "커피를 좋아해요 · 영화를 좋아해요"],
+      ["점과거", "gustó · gustaron", "Me gustó mucho la cena. · Me gustaron las tapas.", "저녁이 아주 좋았어요 · 타파스가 좋았어요"],
+      ["선과거", "gustaba · gustaban", "De niño me gustaba el fútbol. · Me gustaban los dulces.", "어릴 때 축구를 좋아했어요 · 단 것을 좋아하곤 했어요"],
+      ["단순미래", "gustará · gustarán", "¿Te gustará viajar a Japón? · Les gustarán las fotos.", "일본 여행이 좋을 것 같아? · 사진이 마음에 들 거예요"],
+      ["조건형", "gustaría · gustarían", "Me gustaría un café. · Nos gustarían dos entradas.", "커피 한 잔 주세요 · 표 두 장이면 좋겠어요"],
+      ["접속법 현재", "guste · gusten", "Espero que te guste la comida. · Ojalá les gusten las fotos.", "음식이 마음에 들길 바라요 · 사진이 마음에 들길 바라요"]
+    ]
+  };
+
+  var T36_DOBLE = {
+    cols: [
+      { h: "누구에게", s: "간접목적" },
+      { h: "결합 형태", s: "간접 + 직접" },
+      { h: "예", s: "" },
+      { h: "뜻", s: "" }
+    ],
+    rows: [
+      ["^me^<br><small>나에게</small>", "me lo · me la · me los · me las", "¿Me lo prestas? · Me la devolvió.", "빌려줄래? · 그녀가 내게 그것을 돌려줬어"],
+      ["^te^<br><small>너에게</small>", "te lo · te la · te los · te las", "Te lo mando ahora. · Te las envío por correo.", "지금 보내 줄게 · 이메일로 보내 줄게"],
+      ["^le^<br><small>그 · 그녀 · 당신</small>", "le lo ✗ → se lo · se la · se los · se las", "Se lo di ayer. · Se la dejé en la mesa.", "어제 그에게 그걸 줬어 · 탁자에 두고 왔어"],
+      ["^nos^<br><small>우리에게</small>", "nos lo · nos la · nos los · nos las", "Nos lo explicó ayer.", "어제 우리에게 그것을 설명해 줬어"],
+      ["^os^<br><small>너희에게</small>", "os lo · os la · os los · os las", "Os lo digo ahora mismo.", "지금 바로 말해 줄게"],
+      ["^les^<br><small>그들 · 그녀들 · 당신들</small>", "le lo ✗ → se lo · se la · se los · se las", "Se las mandé a ellos ayer.", "어제 그들에게 그것들을 보냈어"]
+    ]
+  };
+
+  var T36_ORDEN = {
+    cols: [
+      { h: "문장 자리", s: "" },
+      { h: "규칙", s: "" },
+      { h: "예문", s: "" },
+      { h: "메모", s: "" }
+    ],
+    rows: [
+      ["단일 활용동사", "동사 앞", "Se lo di ayer.", "«le lo» ✗ → «se lo» ✓"],
+      ["동사원형 · 현재분사", "앞 동사 앞 또는 뒤에 붙여쓰기", "Te lo voy a dar.<br>= Voy a dártelo.<br><small>Estoy escribiéndosela.</small>", "붙이면 악센트(á · é · í)를 옮겨요"],
+      ["긍정 명령형", "동사 뒤에 붙여쓰기", "Dámelo.<br>Explícaselo.<br>Dímelo.", "da → dámelo · di → dímelo"],
+      ["부정 명령형", "no + 대명사 + 접속법 현재", "No me lo digas.<br>No se lo des.", "«no» 다음에 띄어 쓰기 · «No dáselo» ✗"],
+      ["현재완료", "haber 앞", "Ya se lo he contado.", "«He se lo contado» ✗ — 분사 뒤 금지"]
+    ]
+  };
+
+  var T36_TRAP = {
+    cols: [
+      { h: "틀린 말", s: "" },
+      { h: "바른 말", s: "" },
+      { h: "왜", s: "" }
+    ],
+    rows: [
+      ["*Me gusto el café.", "^Me gusta el café.^", "«el café»가 주어(단수) → 3인칭 단수 «gusta» · «me»는 간접목적어"],
+      ["*A mí gusta viajar.", "^A mí me gusta viajar.^", "«a mí»는 강조일 뿐 — «me»를 꼭 넣어요"],
+      ["*Le lo mandé ayer.", "^Se lo mandé ayer.^", "«le / les» + «lo / la / los / las» → 반드시 «se lo»"],
+      ["*Me encanta las películas.", "^Me encantan las películas.^", "«las películas»가 복수 주어 → «encantan»"],
+      ["*No dáselo.", "^No se lo des.^", "부정 명령은 «no» + 대명사 + 접속법 현재 · dar → des"],
+      ["*He se lo dicho.", "^Se lo he dicho.^", "현재완료 대명사는 «haber» 앞 — 분사 뒤 금지"]
+    ]
+  };
+
+  var T36_IRR1 = {
+    cols: [
+      { h: "시제", s: "3인칭 단 · 복수" },
+      { h: "gustar", s: "" },
+      { h: "encantar", s: "" },
+      { h: "molestar", s: "" }
+    ],
+    rows: [
+      ["현재", "gusta<br>gustan", "encanta<br>encantan", "molesta<br>molestan"],
+      ["점과거", "gustó<br>gustaron", "encantó<br>encantaron", "molestó<br>molestaron"],
+      ["선과거", "gustaba<br>gustaban", "encantaba<br>encantaban", "molestaba<br>molestaban"],
+      ["단순미래", "gustará<br>gustarán", "encantará<br>encantarán", "molestará<br>molestarán"],
+      ["조건형", "gustaría<br>gustarían", "encantaría<br>encantarían", "molestaría<br>molestarían"],
+      ["접속법 현재", "guste<br>gusten", "encante<br>encanten", "moleste<br>molesten"]
+    ]
+  };
+
+  var T36_IRR2 = {
+    cols: [
+      { h: "시제", s: "3인칭 단 · 복수" },
+      { h: "parecer", s: "" },
+      { h: "faltar", s: "" },
+      { h: "doler", s: "" }
+    ],
+    rows: [
+      ["현재", "parece<br>parecen", "falta<br>faltan", "duele<br>duelen"],
+      ["점과거", "pareció<br>parecieron", "faltó<br>faltaron", "dolió<br>dolieron"],
+      ["선과거", "parecía<br>parecían", "faltaba<br>faltaban", "dolía<br>dolían"],
+      ["단순미래", "parecerá<br>parecerán", "faltará<br>faltarán", "dolerá<br>dolerán"],
+      ["조건형", "parecería<br>parecerían", "faltaría<br>faltarían", "dolería<br>dolerían"],
+      ["접속법 현재", "parezca<br>parezcan", "falte<br>falten", "duela<br>duelan"]
+    ]
+  };
+
+  var VOCAB36 = [
+    ["gustar", "동사 [구스타르] · 좋아하다 · 마음에 들다 — Me gusta el café sin azúcar."],
+    ["encantar", "동사 [엔칸타르] · 무척 좋아하다 — Me encantan las películas de acción."],
+    ["interesar", "동사 [인테레사르] · 관심이 있다 — ¿Te interesa la historia de España?"],
+    ["importar", "동사 [임포르타르] · 중요하다 · 신경 쓰이다 — No me importa lo que digan."],
+    ["molestar", "동사 [몰레스타르] · 귀찮다 · 짜증 나다 — Me molesta el ruido de la calle."],
+    ["parecer", "동사 [파레세르] · ~처럼 느껴지다 — Me parece muy buena idea."],
+    ["faltar", "동사 [팔타르] · 부족하다 · 남아 있다 — Nos faltan dos sillas."],
+    ["quedar", "동사 [케다르] · 남다 · 잘 맞다 — Me queda bien esta camisa."],
+    ["doler", "동사 [돌레르] · 아프다 — Me duele la cabeza desde ayer."],
+    ["caer bien", "표현 [카에르 비엔] · 마음에 들다(사람) — Me cae bien tu hermano."],
+    ["a mí también", "표현 [아 미 탐비엔] · 나도 그래 — A mí también me gusta el té."],
+    ["a mí tampoco", "표현 [아 미 탐포코] · 나도 안 그래 — A mí tampoco me gusta esperar."],
+    ["prestar", "동사 [프레스타르] · 빌려주다 — ¿Me lo prestas un momento?"],
+    ["devolver", "동사 [데볼베르] · 돌려주다(o→ue) — Te lo devuelvo mañana."],
+    ["mandar", "동사 [만다르] · 보내다 — Se lo mando por correo."],
+    ["regalar", "동사 [레갈라르] · 선물하다 — Se la regalé a mi hermana."],
+    ["contar", "동사 [콘타르] · 이야기하다 · 세다(o→ue) — Se lo conté todo a Marta."],
+    ["explicar", "동사 [엑스플리카르] · 설명하다 — Explícaselo otra vez, por favor."],
+    ["el regalo", "명사 [엘 레갈로] · 선물 — Este regalo es para ti."],
+    ["la llave", "명사 [라 야베] · 열쇠 — ¿Me das las llaves, por favor?"]
+  ];
+
   function sixTableHTML(cols, rows) {
     return flatTableHTML(cols, rows).replace(
       'class="conj tight flat"',
@@ -9551,6 +9830,40 @@
       h += aheadHTML("8", "실전 어휘·표현 20개 — 말하기·쓰기 실전 연습", "오늘 말하기·쓰기 연습에 바로 써먹을 표현 20개예요. 품사와 발음 힌트를 곁들였으니, 스페인어 표현 → 뜻 → 짧은 예문 순으로 소리 내어 두 번씩 읽어 보세요.",
         vocabHTML(VOCAB35) +
         '<div class=\"tip\"><b>재귀·변화</b> · darse cuenta de · llevarse bien con · negarse a · ponerse nervioso · volverse loco · quedarse en blanco.<br><b>동사구</b> · dejar de fumar · llevar dos años trabajando · volver a intentarlo · acabar de llegar.<br><b>se 표현</b> · se venden pisos(수동 se, 수 일치) · se dice que…(비인칭 se, 3인칭 단수).<br><b>시간·대비</b> · al día siguiente · por si acaso.<br><b>다음 진도</b> · 화요일 12월 22일 36일차는 새 진도예요. 오늘은 1~34일차를 한 번에 총점검했어요.</div>');
+
+    } else if (state.day === "d36") {
+      h += aheadHTML("1", "gustar류 동사 핵심 원리 & 필수 9동사 표", "«나를 좋아하다»가 아니라 «나에게 마음에 들다»예요. 구조는 (a + 대상) + 간접목적대명사(me · te · le · nos · os · les) + 동사 3인칭 단수/복수 + 주어(단수 명사 · 동사원형 / 복수 명사) 순서예요. 동사는 주어에 맞춰 3인칭 단수·복수로만 바뀌고, 사람은 «me»처럼 간접목적대명사로 앞에 와요. 아래 9동사는 뜻과 함께 예문을 소리 내어 읽어 보세요.",
+        flatTableHTML(T36_GUSTAR.cols, T36_GUSTAR.rows) +
+        '<div class="tip"><b>공식</b> · (a + 대상) + me · te · le · nos · os · les + 동사 3인칭 단수/복수 + 주어.<br><b>주어는 뒤에</b> · «Me gusta el café»(단수 주어 → gusta) ↔ «Me gustan las películas»(복수 주어 → gustan). 사람 «me»는 주어가 아니에요.<br><b>동사원형은 단수</b> · «Me gusta viajar» · «Me encanta bailar» · «Me molesta esperar» — 원형 주어는 언제나 3인칭 단수.<br><b>«me gusta» vs «me gustas»</b> · «Me gustas»(내가 너를 좋아해)처럼 주어가 «tú»일 때만 «gustas»가 돼요.<br><b>참고 — caer bien/mal</b> · 사람이 마음에 드는지 말할 때도 같은 구조 — «Me cae bien Marta»(마르타와 마음이 잘 맞아요) · «Me caen bien tus amigos».</div>');
+
+      h += aheadHTML("2", "a + 인칭 강조·구분 표 — «a mí me», «a ti te»", "«a mí»는 «me»를 강조하거나 «다른 사람 말고 나는» 하고 구분할 때 써요. 이때 «a mí»만 쓰면 틀리고 «me»를 꼭 함께 써야 해요. 3인칭은 «a él / a ella / a usted»가 모두 «le», «a ellos / a ellas / a ustedes»가 모두 «les»로 받아요.",
+        flatTableHTML(T36_A.cols, T36_A.rows) +
+        '<div class="tip"><b>«a mí»는 강조</b> · «me»가 이미 누구인지 말하니 «a mí»는 «나 말고 다른 사람은…» 하고 강조하거나 «a Marta le gusta…»처럼 이름·명사를 붙일 때 써요.<br><b>«me» 누락 금지</b> · «A mí gusta viajar» ✗ → «A mí me gusta viajar» ✓ · «A ti encanta» ✗ → «A ti te encanta» ✓.<br><b>3인칭 구분</b> · «a él»(그) · «a ella»(그녀) · «a usted»(당신) → 모두 «le» · «a ellos» · «a ellas» · «a ustedes» → 모두 «les».<br><b>«a»를 쓰는 이유</b> · 간접목적어(사람) 앞에는 «a» — «A Marta le doy el libro» · «A mis padres les gusta el cine».<br><b>나란히 말하기</b> · «A mí me gusta el té, pero a ti te gusta el café».</div>');
+
+      h += aheadHTML("3", "시제별 gustar류 변화 표 — gusta · gustó · gustaba · gustará · gustaría · guste", "me · te · le · nos · os · les는 그대로 두고 «gustar»만 시제와 단·복수에 맞춰 바뀌어요. 현재 «me gusta»에서 점과거 «me gustó», 선과거 «me gustaba», 단순미래 «me gustará», 조건형 «me gustaría», 접속법 현재 «me guste»까지 여섯 시제를 예문으로 확인해 보세요.",
+        flatTableHTML(T36_TENSE.cols, T36_TENSE.rows).replace('class="conj tight flat"', 'class="conj tight flat d36tense"') +
+        '<div class="tip"><b>같은 틀, 다른 시제</b> · «Me gusta el café»(지금) · «Me gustó la cena»(어제 한 번) · «Me gustaba el café»(예전에 즐겨 마시곤 했다).<br><b>정중한 부탁</b> · «Me gustaría un café con leche» = «카페라떼 한 잔 주세요» — 공손하게 말할 때 아주 많이 써요.<br><b>접속법</b> · «Espero que te guste» · «Ojalá les gusten las fotos» · «No creo que le guste» — 주절이 소망·감정이면 «guste / gusten».<br><b>미래도 3인칭</b> · «¿Te gustará viajar a Japón?» — 주어가 «tú»여도 «te»가 앞에 있으니 동사는 3인칭 «gustará».<br><b>단·복수만 맞추기</b> · «me gustó» ↔ «me gustaron» · «me gustaba» ↔ «me gustaban» · «me gustaría» ↔ «me gustarían».</div>');
+
+      h += aheadHTML("4", "이중 목적대명사 공식 & «le/les → se» 변환 표", "«누구에게 무엇을»을 한 번에 말할 때는 간접목적대명사(사람) 먼저, 직접목적대명사(사물) 나중 순서예요. «me lo» · «te la» · «nos los» · «os las»처럼 두 대명사가 붙어요. 특히 «le / les»가 «lo / la / los / las» 앞에 오면 소리가 어색해서 반드시 «se lo / se la / se los / se las»로 바뀌어요. «le lo»는 절대 쓰지 않아요.",
+        flatTableHTML(T36_DOBLE.cols, T36_DOBLE.rows) +
+        '<div class="tip"><b>공식</b> · 간접(사람) + 직접(사물) — «me lo» · «te la» · «nos los» · «os las».<br><b>le/les → se</b> · «le lo» · «les la» ✗ → 반드시 «se lo» · «se la» · «se los» · «se las» ✓.<br><b>«se»의 두 얼굴</b> · «Se lo di»의 «se»는 «le/les»가 바뀐 것 — «누구에게»를 가리켜요. «Se lava»의 «se»는 재귀동사예요.<br><b>누가 받는지 모호하면</b> · 뒤에 «a él» · «a ella» · «a usted» · «a ellos» · «a ustedes»를 붙여요 — «Se lo di a ella» · «Se las mandé a ustedes».<br><b>문맥으로</b> · «¿Me lo prestas?» · «Te la devuelvo mañana» · «Se lo explicó a Marta» · «Nos lo dijo ayer».</div>');
+
+      h += aheadHTML("5", "이중 목적대명사 어순 & 강세 위치 표", "두 대명사는 항상 «사람 먼저, 사물 나중» 순서를 지켜요. 활용된 동사 앞에 붙이는 게 기본이고, 원형·현재분사·긍정 명령 뒤에 붙여 쓸 때는 원래 강세를 지키기 위해 악센트(á · é · í)를 찍어요. 부정 명령은 «no»와 동사 사이, 현재완료는 «haber» 앞이에요.",
+        flatTableHTML(T36_ORDEN.cols, T36_ORDEN.rows).replace('class="conj tight flat"', 'class="conj tight flat d36ord"') +
+        '<div class="tip"><b>위치 네 가지</b> · 활용동사 앞(Se lo di) · 원형 앞 또는 뒤(Voy a dártelo = Te lo voy a dar) · 현재분사 뒤(Estoy escribiéndosela) · 긍정 명령 뒤(Dámelo · Explícaselo).<br><b>부정 명령</b> · «no» + 대명사 + 접속법 현재 — «No me lo digas» · «No se lo des». «No dáselo» ✗.<br><b>현재완료</b> · 대명사는 «haber» 앞 — «Ya se lo he contado» ✓ · «He se lo contado» ✗.<br><b>강세 이동</b> · da → dámelo · da + se + lo → dáselo · explica → explícaselo · decir → dímelo · dar + te + lo → dártelo · escribiendo → escribiéndotelo.<br><b>외우기</b> · 원형과 긍정 명령 뒤에 붙이면 강세를 꼭 확인하세요.</div>');
+
+      h += aheadHTML("6", "자주 틀리는 말 → 바른 말 클리닉", "오늘 배운 gustar류와 이중 목적대명사에서 가장 많이 걸리는 여섯 문장이에요. 왼쪽 칸이 틀린 말이고 오른쪽 칸이 바른 말이니, 먼저 왼쪽만 읽고 무엇이 틀렸는지 찾은 뒤 오른쪽을 보세요.",
+        flatTableHTML(T36_TRAP.cols, T36_TRAP.rows) +
+        '<div class="tip"><b>여섯 함정 한 줄</b> · gusto → gusta(주어 일치) · a mí만 쓰면 ✗ · le lo ✗ → se lo ✓ · 복수 주어엔 encantan · 부정 명령은 no se lo des · 현재완료는 se lo he dicho.<br><b>고치는 순서</b> · ① 주어(뒤 명사)의 단·복수 확인 ② 간접대명사(me · te · le · nos · os · les) 확인 ③ «le lo» → «se lo» 바꾸기.<br><b>동사원형 주어</b> · «Me gusta viajar» · «Me encanta bailar» — 언제나 단수.<br><b>명령·완료</b> · 긍정 명령은 붙여 쓰고(¡Dámelo!), 부정 명령은 띄어 쓰고(No se lo des), 현재완료는 haber 앞(Se lo he dicho).<br><b>내일 예고</b> · 수요일 12월 23일 37일차는 1~36일차 누적 복습이에요.</div>');
+
+      h += aheadHTML("7", "핵심 6동사 × 6시제 점검표 — gustar · encantar · molestar · parecer · faltar · doler", "오늘 배운 gustar류 여섯 동사를 여섯 시제로 한 번에 놓았어요. 세 동사씩 두 표에 담았고, 각 칸은 위가 3인칭 단수, 아래가 3인칭 복수예요. «현재 → 점과거 → 선과거»와 «단순미래 → 조건형 → 접속법 현재»를 소리 내어 읽어 보세요. 앞에 me · te · le · nos · os · les를 붙여 «me gusta / me gustan»처럼 써요.",
+        flatTableHTML(T36_IRR1.cols, T36_IRR1.rows).replace('class="conj tight flat"', 'class="conj tight flat d36irr"') +
+        flatTableHTML(T36_IRR2.cols, T36_IRR2.rows).replace('class="conj tight flat"', 'class="conj tight flat d36irr"') +
+        '<div class="tip"><b>gustar</b> · gusta · gustan / gustó · gustaron / gustaba · gustaban / gustará · gustarán / gustaría · gustarían / guste · gusten — 규칙 -ar.<br><b>encantar</b> · encanta · encantan — 뜻만 강한 «무척 좋아하다» · 구조는 gustar와 완전히 같아요.<br><b>molestar</b> · molesta · molestan — «짜증 나다» · 규칙 -ar.<br><b>parecer</b> · parece · parecen / pareció · parecieron / parecía · parecían / parecerá · parecerán / parecería · parecerían / parezca · parezcan — 점과거 «pareció» · 접속법 «parezca».<br><b>faltar</b> · falta · faltan — «부족하다» · «Nos faltan dos sillas».<br><b>doler</b> · duele · duelen / dolió · dolieron / dolía · dolían / dolerá · dolerán / dolería · dolerían / duela · duelan — o→ue 부츠(현재 · 접속법) + 점과거 «dolió»(o→u).</div>');
+
+      h += aheadHTML("8", "실전 어휘·표현 20개 — gustar류 · 강조 · 전달 동사 · 일상 명사", "오늘 문장에 바로 써먹을 표현 20개예요. gustar류 9동사와 «caer bien», 강조·부정 표현, 전달 동사, 일상 명사로 나눠 담았으니 스페인어 표현 → 뜻 → 짧은 예문 순으로 소리 내어 두 번씩 읽어 보세요.",
+        vocabHTML(VOCAB36) +
+        '<div class="tip"><b>gustar류</b> · gustar · encantar · interesar · importar · molestar · parecer · faltar · quedar · doler · caer bien.<br><b>강조·부정</b> · a mí también(나도) · a mí tampoco(나도 안).<br><b>전달 동사</b> · prestar(빌려주다) · devolver(돌려주다) · mandar(보내다) · regalar(선물하다) · contar(이야기하다) · explicar(설명하다).<br><b>일상 명사</b> · el regalo(선물) · la llave(열쇠).<br><b>다음 진도</b> · 수요일 12월 23일 37일차는 1~36일차 누적 복습이에요. 새 문법은 금요일 12월 25일 39일차에 나가요.</div>');
 
     }
 
